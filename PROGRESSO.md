@@ -1,16 +1,16 @@
 # Progresso — Projeto 00: Fundação do repositório Ponte
 
 ## Próximo passo
-Fase 4, fatia 2: configurar o CI no GitHub Actions (C3).
+Fase 4, fatia 5: construir o gerador `pnpm novo-projeto <nome>` (C10).
 
 ## Fatias
 | # | Fatia | Status | Data |
 |---|---|---|---|
 | 1 | Esqueleto do workspace pnpm + script `pnpm verificar` (C1, C2) | ✅ | 2026-12-05 |
-| 2 | CI no GitHub Actions (C3) | ⬜ | |
-| 3 | Documentação principal: README.md, README.en.md, LICENSE, ROADMAP.md (C4, C5, C6, C7) | ⬜ | |
-| 4 | Arquivos de comunidade: CONTRIBUTING.md, CODE_OF_CONDUCT.md, templates `.github/` (C8, C9) | ⬜ | |
-| 5 | Gerador `pnpm novo-projeto` (C10) | ⬜ | |
+| 2 | CI no GitHub Actions (C3) | ✅ | 2026-12-05 |
+| 3 | Documentação principal: README.md, README.en.md, LICENSE, ROADMAP.md (C4, C5, C6, C7) | ✅ | 2026-12-05 |
+| 4 | Arquivos de comunidade: CONTRIBUTING.md, CODE_OF_CONDUCT.md, templates `.github/` (C8, C9) | ✅ | 2026-12-05 |
+| 5 | Gerador `pnpm novo-projeto` (C10) | 🔄 | 2026-12-05 |
 | 6 | Pasta `ideias/` com os 22 projetos (C11) | ⬜ | |
 
 ## Decisões
@@ -21,8 +21,8 @@ Fase 4, fatia 2: configurar o CI no GitHub Actions (C3).
 - 2026-12-04 — `pnpm` instalado via `npm install -g pnpm` (não via `corepack enable`, que falhou com EPERM por exigir escrita em `C:\Program Files\nodejs` — ambiente sem privilégio de admin). Node local: v24.11.0 (acima do mínimo v20 exigido).
 
 ## Pendências e [VERIFICAR]
-- [VERIFICAR] Versão atual do Contributor Covenant (CODE_OF_CONDUCT.md) — confirmar na fonte oficial antes de fixar, não assumir de memória (Lei 4).
 - [VERIFICAR] Versão atual do `@modelcontextprotocol/sdk` e API relevante, quando chegarmos em projetos que usam MCP (06, outros) — confirmar no registro oficial do pacote antes de usar.
+- `[VERIFICAR]` deixado dentro do próprio `CODE_OF_CONDUCT.md`: Rafael precisa definir o e-mail/canal oficial de denúncias antes de considerar esse arquivo definitivo.
 - Não criado ainda: repositório remoto no GitHub (`ponte`). Precisa ser criado (por Rafael, ou com autorização explícita dele) antes do primeiro push, que só acontece ao fim desta fatia/fundação.
 
 ## Diário
@@ -35,3 +35,8 @@ Fase 4, fatia 2: configurar o CI no GitHub Actions (C3).
 - Feito: criados `.nvmrc`, `.editorconfig`, `.gitignore`, `pnpm-workspace.yaml`, `tsconfig.base.json`, `package.json` raiz (devDependencies: `@biomejs/biome@2.6.10`, `typescript@7.0.2`, `vitest@5.1.2`, versões confirmadas no registro npm — Lei 4). `biome.json` gerado com `biome init` (não digitado à mão) e ajustado: indentação de 2 espaços e `files.includes` excluindo `**/*.md` (os prompts/templates são prosa, não código formatado por linter).
 - Verificação rodada: `pnpm install` → sucesso, 40 pacotes. `pnpm verificar` → `biome check .` (4 arquivos, 0 erros) + `pnpm -r --if-present run verificar` (0 de 1 workspace projects, esperado — ainda não existe nenhum projeto) → **exit code 0**.
 - Problemas: `corepack enable` falhou com EPERM (sem admin para escrever em `Program Files\nodejs`); contornado instalando `pnpm` via `npm install -g pnpm` (registrado em Decisões).
+
+### 2026-12-05 — Fatias 2, 3 e 4
+- Feito: `.github/workflows/ci.yml` (checkout + pnpm/action-setup@v4 + setup-node@v4 lendo `.nvmrc` + `pnpm install --frozen-lockfile` + `pnpm verificar`, matriz ubuntu/windows/macos). `README.md` reescrito (substituindo o rascunho inicial, como o próprio prompt previa), `README.en.md` novo, `LICENSE` MIT (Rafael Teixeira, 2026), `ROADMAP.md`. `CONTRIBUTING.md` e `CODE_OF_CONDUCT.md` (Contributor Covenant **3.0** — a versão em uso mudou para 3.0 desde que o prompt original foi escrito pensando em 2.1; confirmado na fonte oficial, não assumido de memória). Templates `.github/ISSUE_TEMPLATE/bug_report.md`, `.github/ISSUE_TEMPLATE/project_idea.md`, `.github/PULL_REQUEST_TEMPLATE.md`.
+- Verificação rodada: `.github/workflows/ci.yml` parseado com sucesso via `pnpm dlx js-yaml@5.5.0` (saída JSON válida, estrutura confere). `pnpm verificar` → exit code 0 após cada arquivo novo adicionado.
+- Problemas: nenhum. Decisão: o e-mail/canal de denúncias do `CODE_OF_CONDUCT.md` ficou marcado `[VERIFICAR]` porque é uma decisão do Rafael (qual canal oficial usar), não algo que eu deveria inventar.
