@@ -1,0 +1,19 @@
+{
+  "name": "ponte",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Ferramentas open source para quem quer trabalhar melhor com IA e gerar renda com tecnologia, do iniciante ao experiente.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "packageManager": "pnpm@12.26.0",
+  "scripts": {
+    "verificar": "biome check . && pnpm -r --if-present run verificar"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.10",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
+  }
+}

@@ -1,6 +1,6 @@
 # Contrato — Projeto 00: Fundação do repositório Ponte
 
-**Versão:** 1 · **Data:** 2026-12-04 · **Status:** rascunho
+**Versão:** 1 · **Data:** 2026-12-04 · **Status:** aprovado
 
 ## Objetivo em uma frase
 Deixar o monorepo Ponte pronto para receber os 22 projetos: padrões de código, verificação automática, documentação e um gerador de novos projetos — qualquer pessoa que chegar ao repositório entende em 30 segundos o que é e como contribuir.
@@ -12,8 +12,8 @@ Rafael (e qualquer colaborador futuro) que for abrir o repositório `ponte` pela
 
 | ID | Critério | Como verificar | Status |
 |---|---|---|---|
-| C1 | Workspace pnpm configurado (`pnpm-workspace.yaml`, `package.json` raiz, `tsconfig.base.json` strict, `biome.json`, `.gitignore`, `.editorconfig`, `.nvmrc` Node 20) | `pnpm install` roda sem erro numa pasta recém-clonada | ⬜ |
-| C2 | Script `pnpm verificar` existe e roda lint + tipos + testes de todos os projetos | Rodar `pnpm verificar` e mostrar a saída | ⬜ |
+| C1 | Workspace pnpm configurado (`pnpm-workspace.yaml`, `package.json` raiz, `tsconfig.base.json` strict, `biome.json`, `.gitignore`, `.editorconfig`, `.nvmrc` Node 20) | `pnpm install` roda sem erro numa pasta recém-clonada | ✅ |
+| C2 | Script `pnpm verificar` existe e roda lint + tipos + testes de todos os projetos | Rodar `pnpm verificar` e mostrar a saída | ✅ |
 | C3 | CI configurado | `.github/workflows/ci.yml` válido (YAML parseado com sucesso), matriz ubuntu/windows/macos | ⬜ |
 | C4 | `README.md` (PT-BR) completo | Contém: o que é a Ponte, os 5 pilares, tabela dos 22 projetos com status, "Como contribuir", seção "Por que confiar" (as 7 Leis) | ⬜ |
 | C5 | `README.en.md` | Mesma estrutura do README.md, em inglês | ⬜ |
@@ -37,4 +37,4 @@ Legenda: ⬜ pendente · ✅ comprovado (com evidência) · ❌ não cumprido (c
 - Repositório local já criado em `C:\Users\USER\Desktop\ponte` (pasta nova, separada da aurafarming), com o conteúdo do pacote (`CLAUDE.md`, prompts, templates) já commitado.
 
 ## Aprovação
-- [ ] Usuário aprovou em AAAA-MM-DD
+- [x] Usuário aprovou em 2026-12-04
