@@ -21,8 +21,8 @@ Rafael (e qualquer colaborador futuro) que for abrir o repositório `ponte` pela
 | C7 | `ROADMAP.md` com as fases de `COMO-USAR.md` | Arquivo presente, fases batem com a tabela "Ordem recomendada" | ✅ |
 | C8 | `CONTRIBUTING.md` e `CODE_OF_CONDUCT.md` | Arquivos presentes; CoC é a versão atual do Contributor Covenant (confirmada antes de usar — Lei 4) | ✅ |
 | C9 | Templates `.github/` (issue de bug, issue de ideia, PR com checklist) | Arquivos presentes em `.github/ISSUE_TEMPLATE/` e `.github/PULL_REQUEST_TEMPLATE.md` | ✅ |
-| C10 | Gerador `pnpm novo-projeto <nome>` funciona | Rodar `pnpm novo-projeto teste-x`, conferir estrutura criada (`package.json`, `src/index.ts`, teste exemplo, README, CONTRATO.md, PROGRESSO.md), `pnpm verificar` continua passando, depois remover a pasta de teste | ⬜ |
-| C11 | Pasta `ideias/` criada | Um arquivo curto por projeto ainda não iniciado (nome, missão, pilar, link do prompt) — os 21 restantes (01 a 22, exceto o que for iniciado primeiro) | ⬜ |
+| C10 | Gerador `pnpm novo-projeto <nome>` funciona | Rodar `pnpm novo-projeto teste-x`, conferir estrutura criada (`package.json`, `src/index.ts`, teste exemplo, README, CONTRATO.md, PROGRESSO.md), `pnpm verificar` continua passando, depois remover a pasta de teste | ✅ |
+| C11 | Pasta `ideias/` criada | Um arquivo curto por projeto ainda não iniciado (nome, missão, pilar, link do prompt) — os 21 restantes (01 a 22, exceto o que for iniciado primeiro) | ✅ |
 
 Legenda: ⬜ pendente · ✅ comprovado (com evidência) · ❌ não cumprido (com motivo)
 

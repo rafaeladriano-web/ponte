@@ -1,7 +1,7 @@
 # Progresso — Projeto 00: Fundação do repositório Ponte
 
 ## Próximo passo
-Fase 4, fatia 5: construir o gerador `pnpm novo-projeto <nome>` (C10).
+Fase 5 (Verificação final) e Fase 7 (Entrega): rodar uma verificação de ponta a ponta numa clonagem limpa e escrever o `RELATORIO-FINAL.md` do Projeto 00. Depois disso, a Fundação está pronta e o próximo passo real é escolher o primeiro dos 22 projetos (Mês 1: 08-skills-brasil ou 21-raio-x-sites, por `ROADMAP.md`) e repetir o fluxo de 7 fases para ele.
 
 ## Fatias
 | # | Fatia | Status | Data |
@@ -10,8 +10,8 @@ Fase 4, fatia 5: construir o gerador `pnpm novo-projeto <nome>` (C10).
 | 2 | CI no GitHub Actions (C3) | ✅ | 2026-12-05 |
 | 3 | Documentação principal: README.md, README.en.md, LICENSE, ROADMAP.md (C4, C5, C6, C7) | ✅ | 2026-12-05 |
 | 4 | Arquivos de comunidade: CONTRIBUTING.md, CODE_OF_CONDUCT.md, templates `.github/` (C8, C9) | ✅ | 2026-12-05 |
-| 5 | Gerador `pnpm novo-projeto` (C10) | 🔄 | 2026-12-05 |
-| 6 | Pasta `ideias/` com os 22 projetos (C11) | ⬜ | |
+| 5 | Gerador `pnpm novo-projeto` (C10) | ✅ | 2026-12-05 |
+| 6 | Pasta `ideias/` com os 22 projetos (C11) | ✅ | 2026-12-05 |
 
 ## Decisões
 - 2026-12-04 — Repositório local criado em `C:\Users\USER\Desktop\ponte` (pasta nova, separada da `aurafarming`) — pasta própria por ser um projeto/metodologia distinto, não faz sentido misturar com o monorepo da aurafarming.
@@ -40,3 +40,8 @@ Fase 4, fatia 5: construir o gerador `pnpm novo-projeto <nome>` (C10).
 - Feito: `.github/workflows/ci.yml` (checkout + pnpm/action-setup@v4 + setup-node@v4 lendo `.nvmrc` + `pnpm install --frozen-lockfile` + `pnpm verificar`, matriz ubuntu/windows/macos). `README.md` reescrito (substituindo o rascunho inicial, como o próprio prompt previa), `README.en.md` novo, `LICENSE` MIT (Rafael Teixeira, 2026), `ROADMAP.md`. `CONTRIBUTING.md` e `CODE_OF_CONDUCT.md` (Contributor Covenant **3.0** — a versão em uso mudou para 3.0 desde que o prompt original foi escrito pensando em 2.1; confirmado na fonte oficial, não assumido de memória). Templates `.github/ISSUE_TEMPLATE/bug_report.md`, `.github/ISSUE_TEMPLATE/project_idea.md`, `.github/PULL_REQUEST_TEMPLATE.md`.
 - Verificação rodada: `.github/workflows/ci.yml` parseado com sucesso via `pnpm dlx js-yaml@5.5.0` (saída JSON válida, estrutura confere). `pnpm verificar` → exit code 0 após cada arquivo novo adicionado.
 - Problemas: nenhum. Decisão: o e-mail/canal de denúncias do `CODE_OF_CONDUCT.md` ficou marcado `[VERIFICAR]` porque é uma decisão do Rafael (qual canal oficial usar), não algo que eu deveria inventar.
+
+### 2026-12-05 — Fatias 5 e 6
+- Feito: `scripts/novo-projeto.mjs` (gerador `pnpm novo-projeto <nome>` — valida nome, cria pasta com `package.json`, `tsconfig.json` estendendo o base, `src/index.ts` + teste Vitest de exemplo, `README.md` "Comece em 3 passos", e copia `CONTRATO.md`/`PROGRESSO.md` de `templates/`). Decisão: o `verificar` de cada sub-projeto roda só `tsc` + `vitest`, não repete `biome check .` (já coberto uma vez pelo `verificar` da raiz) — evita checar lint duas vezes. Pasta `ideias/` criada com os 22 projetos (01 a 22), cada um com nome, missão, pilar e link para o prompt completo.
+- Verificação rodada: `pnpm novo-projeto teste-x` → estrutura completa criada; `pnpm install` linkou `tsc`/`vitest` em `teste-x/node_modules/.bin`; `pnpm verificar` → biome 0 erros + `tsc --noEmit` + `vitest run` (1 teste, passou) → **exit code 0**; pasta `teste-x` removida depois e `pnpm verificar` continuou passando (exit 0).
+- Problemas: formatação do `scripts/novo-projeto.mjs` e do `tsconfig.json` gerado não batia com o Biome na primeira tentativa — corrigido com `biome check --write .` (o próprio gerador agora produz JSON já no formato que o Biome aceita, porque o biome --write não altera a lógica, só a formatação do arquivo fonte do gerador).

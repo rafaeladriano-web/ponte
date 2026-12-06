@@ -9,7 +9,8 @@
   },
   "packageManager": "pnpm@12.26.0",
   "scripts": {
-    "verificar": "biome check . && pnpm -r --if-present run verificar"
+    "verificar": "biome check . && pnpm -r --if-present run verificar",
+    "novo-projeto": "node scripts/novo-projeto.mjs"
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.10",
