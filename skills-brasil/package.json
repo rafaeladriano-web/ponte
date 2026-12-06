@@ -1,0 +1,17 @@
+{
+  "name": "skills-brasil",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "verificar": "vitest run",
+    "catalogo": "node scripts/gerar-catalogo.mjs",
+    "validar": "node scripts/validar-skill.mjs"
+  },
+  "dependencies": {
+    "js-yaml": "5.5.0"
+  },
+  "devDependencies": {
+    "vitest": "5.1.2"
+  }
+}

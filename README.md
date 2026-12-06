@@ -26,7 +26,7 @@ Se `pnpm verificar` passar, o repositório está pronto. Para criar um projeto n
 
 | # | Projeto | Pilar | Status |
 |---|---|---|---|
-| 00 | [Fundação](prompts/00-fundacao.md) | Base do repositório | 🔄 |
+| 00 | [Fundação](prompts/00-fundacao.md) | Base do repositório | ✅ |
 | 01 | [Treinador de Pedidos](prompts/01-treinador-pedidos.md) | Aprender | ⬜ |
 | 02 | [Contrato de Tarefa](prompts/02-contrato-tarefa.md) | Confiar | ⬜ |
 | 03 | [Recibos](prompts/03-recibos.md) | Confiar | ⬜ |
@@ -34,7 +34,7 @@ Se `pnpm verificar` passar, o repositório está pronto. Para criar um projeto n
 | 05 | [Livro Executável](prompts/05-livro-executavel.md) | Aprender | ⬜ |
 | 06 | [MCP Doutor](prompts/06-mcp-doutor.md) | Entrar | ⬜ |
 | 07 | [Mochila de Contexto](prompts/07-mochila-contexto.md) | Entrar | ⬜ |
-| 08 | [Skills Brasil](prompts/08-skills-brasil.md) | Construir | ⬜ |
+| 08 | [Skills Brasil](prompts/08-skills-brasil.md) | Construir | 🔄 |
 | 09 | [Gravador de Fluxo](prompts/09-gravador-fluxo.md) | Construir | ⬜ |
 | 10 | [Caixa-Preta](prompts/10-caixa-preta.md) | Aprender | ⬜ |
 | 11 | [WhatsApp Áudio](prompts/11-whatsapp-audio.md) | Entrar | ⬜ |

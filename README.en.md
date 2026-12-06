@@ -28,7 +28,7 @@ If `pnpm verify` passes, the repo is ready. To scaffold a new project: `pnpm new
 
 | # | Project | Pillar | Status |
 |---|---|---|---|
-| 00 | [Foundation](prompts/00-fundacao.md) | Repository base | 🔄 |
+| 00 | [Foundation](prompts/00-fundacao.md) | Repository base | ✅ |
 | 01 | [Order Coach](prompts/01-treinador-pedidos.md) | Learn | ⬜ |
 | 02 | [Task Contract](prompts/02-contrato-tarefa.md) | Trust | ⬜ |
 | 03 | [Receipts](prompts/03-recibos.md) | Trust | ⬜ |
@@ -36,7 +36,7 @@ If `pnpm verify` passes, the repo is ready. To scaffold a new project: `pnpm new
 | 05 | [Executable Book](prompts/05-livro-executavel.md) | Learn | ⬜ |
 | 06 | [MCP Doctor](prompts/06-mcp-doutor.md) | Get in | ⬜ |
 | 07 | [Context Backpack](prompts/07-mochila-contexto.md) | Get in | ⬜ |
-| 08 | [Brazil Skills](prompts/08-skills-brasil.md) | Build | ⬜ |
+| 08 | [Brazil Skills](prompts/08-skills-brasil.md) | Build | 🔄 |
 | 09 | [Flow Recorder](prompts/09-gravador-fluxo.md) | Build | ⬜ |
 | 10 | [Black Box](prompts/10-caixa-preta.md) | Learn | ⬜ |
 | 11 | [WhatsApp Audio](prompts/11-whatsapp-audio.md) | Get in | ⬜ |
