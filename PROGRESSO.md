@@ -1,7 +1,7 @@
 # Progresso — Projeto 00: Fundação do repositório Ponte
 
 ## Próximo passo
-Fase 5 (Verificação final) e Fase 7 (Entrega): rodar uma verificação de ponta a ponta numa clonagem limpa e escrever o `RELATORIO-FINAL.md` do Projeto 00. Depois disso, a Fundação está pronta e o próximo passo real é escolher o primeiro dos 22 projetos (Mês 1: 08-skills-brasil ou 21-raio-x-sites, por `ROADMAP.md`) e repetir o fluxo de 7 fases para ele.
+Projeto 00 (Fundação) está **entregue** — ver `RELATORIO-FINAL.md`, todos os 11 critérios ✅. Falta só o Rafael criar o repositório remoto `ponte` no GitHub e fazer o primeiro push (eu não faço isso sozinho, por regra do `CLAUDE.md`). Depois disso, o próximo passo real é escolher o primeiro dos 22 projetos (Mês 1: 08-skills-brasil ou 21-raio-x-sites, por `ROADMAP.md`) e repetir o fluxo de 7 fases para ele.
 
 ## Fatias
 | # | Fatia | Status | Data |
