@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+import { spawnSync } from "node:child_process";
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -114,6 +115,17 @@ const progressoTemplate = readFileSync(
   "utf8",
 );
 writeFileSync(join(destino, "PROGRESSO.md"), progressoTemplate);
+
+const biome = spawnSync(`pnpm exec biome check --write "${destino}"`, {
+  cwd: root,
+  stdio: "inherit",
+  shell: true,
+});
+if (biome.status !== 0) {
+  console.error(
+    "Aviso: não consegui formatar os arquivos gerados automaticamente com o Biome. Rode `pnpm exec biome check --write .` na raiz antes de confiar no `pnpm verificar`.",
+  );
+}
 
 console.log(`Projeto "${nome}" criado em ${destino}`);
 console.log("Próximos passos:");
