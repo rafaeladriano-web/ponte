@@ -5,7 +5,7 @@
   "description": "Ferramentas open source para quem quer trabalhar melhor com IA e gerar renda com tecnologia, do iniciante ao experiente.",
   "license": "MIT",
   "engines": {
-    "node": ">=20"
+    "node": ">=22"
   },
   "packageManager": "pnpm@12.26.0",
   "scripts": {

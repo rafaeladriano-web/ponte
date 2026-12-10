@@ -66,7 +66,7 @@ Se o `PROGRESSO.md` já existir, pule para a fase e a fatia indicadas em "Próxi
 ## Padrões técnicos
 
 - **Monorepo** com pnpm workspaces. Cada projeto é uma pasta na raiz, com seu próprio `package.json`.
-- **Padrão:** Node 20+, TypeScript em modo `strict`, Vitest para testes, Biome para lint e formatação.
+- **Padrão:** Node 22+ (corrigido de "20+" em 2026-12-09: o CI provou que o Vitest 5.1.2 trava ao reportar certos erros em Node 20, por depender de `Map.groupBy`, que só existe a partir do Node 21 — Node 22 é a LTS seguinte, por isso o novo mínimo), TypeScript em modo `strict`, Vitest para testes, Biome para lint e formatação.
 - **Python** (3.11+, com `uv`) só quando a biblioteca necessária não existir em JS/TS de forma madura. Justifique em "Decisões".
 - **MCP:** use o SDK oficial (`@modelcontextprotocol/sdk`). Confira a versão atual e a API na documentação oficial antes de escrever (Lei 4).
 - **Script obrigatório** em cada projeto: `pnpm verificar`, que roda lint, tipos e testes. É ele que prova os critérios.
