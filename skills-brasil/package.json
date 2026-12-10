@@ -9,7 +9,8 @@
     "validar": "node scripts/validar-skill.mjs"
   },
   "dependencies": {
-    "js-yaml": "5.5.0"
+    "js-yaml": "5.5.0",
+    "fast-xml-parser": "5.12.1"
   },
   "devDependencies": {
     "vitest": "5.1.2"

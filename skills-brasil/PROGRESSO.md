@@ -1,13 +1,13 @@
 # Progresso — Projeto 08: Skills Brasil
 
 ## Próximo passo
-Fatia 2: construir a skill `nfe-leitor` (C2).
+Fatia 3: construir a skill `pix-conciliacao` (C3).
 
 ## Fatias
 | # | Fatia | Status | Data |
 |---|---|---|---|
 | 1 | Estrutura da coleção + validador + modelo de skill (C1) | ✅ | 2026-12-05 |
-| 2 | `nfe-leitor` (C2) | ⬜ | |
+| 2 | `nfe-leitor` (C2) | ✅ | 2026-12-09 |
 | 3 | `pix-conciliacao` (C3) | ⬜ | |
 | 4 | `mei-rotina` (C4) | ⬜ | |
 | 5 | Catálogo + guia de contribuição + issues do backlog (C5, C6, C7, C8) | ⬜ | |
@@ -28,3 +28,8 @@ Fatia 2: construir a skill `nfe-leitor` (C2).
 - Feito: `skills/` (vazio, pronto para receber as skills), `modelo-de-skill/` completo (SKILL.md, exemplos/, scripts/ com teste, README), `scripts/lib-skill.mjs` (parsing de frontmatter + validação), `scripts/validar-skill.mjs` (CLI), `scripts/gerar-catalogo.mjs` (CLI), `COMO-CRIAR-UMA-SKILL.md`.
 - Verificação rodada: `vitest run` → 3 arquivos de teste, 4 testes, todos passando (inclui o teste que prova que o validador acusa uma skill quebrada de propósito sem description/exemplos/teste/README, e aprova uma skill bem formada). `pnpm verificar` da raiz → biome 0 erros, exit code 0.
 - Problemas: import de `js-yaml` com `import yaml from "js-yaml"` falhou (`yaml.load` undefined) porque a v5 só exporta nomeado — corrigido para `import { load } from "js-yaml"`. Também precisei rodar `biome check --write .` uma vez para ajustar quebras de linha do meu próprio código.
+
+### 2026-12-09 — Fatia 2
+- Feito: skill `nfe-leitor` completa — `SKILL.md`, `README.md`, `scripts/ler-nfe.mjs` (`lerNFe`, `gerarResumo`, `gerarCSV` + CLI), `scripts/ler-nfe.test.mjs`, dois XMLs fictícios em `exemplos/` (um com `nfeProc` e 2 itens, outro sem envelope e 1 item só, pra testar a normalização de `det` único-vs-array). Dependência nova: `fast-xml-parser@5.12.1` (versão confirmada no npm — Lei 4), escolhida em vez de parsing manual por regex, que seria frágil para XML.
+- Verificação rodada: `vitest run` → 10 testes, todos passando. CLI rodado manualmente de ponta a ponta (`node scripts/ler-nfe.mjs exemplos/*.xml --csv saida.csv`) → resumo e CSV corretos. `pnpm --filter skills-brasil validar skills/nfe-leitor` → ✅. `pnpm --filter skills-brasil catalogo` → `CATALOGO.md` atualizado com a skill. `pnpm verificar` da raiz → exit 0.
+- Problemas (real, pego pela prova de ponta a ponta — Lei 3): o padrão `if (import.meta.url === \`file://${process.argv[1]}\`)` usado para detectar "rodando como CLI" **não funciona no Windows** — `process.argv[1]` vem com barras invertidas (`C:\...`) e `import.meta.url` sempre usa barras normais (`file:///C:/...`), então a comparação nunca batia e o CLI não fazia nada (nem erro, nem saída). Corrigido com `pathToFileURL(process.argv[1]).href`, que normaliza certo nos dois sistemas. O mesmo bug existia no `modelo-de-skill/scripts/exemplo.mjs` (o template!) — corrigido lá também, para não propagar o bug pra toda skill futura copiada dele. `scripts/novo-projeto.mjs` (raiz) não tinha esse problema porque não usa esse padrão.
