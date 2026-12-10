@@ -1,7 +1,7 @@
 # Progresso — Projeto 08: Skills Brasil
 
 ## Próximo passo
-Fatia 4: construir a skill `mei-rotina` (C4).
+Fatia 5: `CATALOGO.md` final (já regenerado — só conferir), `COMO-CRIAR-UMA-SKILL.md` (já existe desde a fatia 1), e as 6 issues do backlog no GitHub (C8) — a única parte desta fatia que falta.
 
 ## Fatias
 | # | Fatia | Status | Data |
@@ -9,6 +9,7 @@ Fatia 4: construir a skill `mei-rotina` (C4).
 | 1 | Estrutura da coleção + validador + modelo de skill (C1) | ✅ | 2026-12-05 |
 | 2 | `nfe-leitor` (C2) | ✅ | 2026-12-09 |
 | 3 | `pix-conciliacao` (C3) | ✅ | 2026-12-09 |
+| 4 | `mei-rotina` (C4) | ✅ | 2026-12-09 |
 | 3 | `pix-conciliacao` (C3) | ⬜ | |
 | 4 | `mei-rotina` (C4) | ⬜ | |
 | 5 | Catálogo + guia de contribuição + issues do backlog (C5, C6, C7, C8) | ⬜ | |
@@ -39,3 +40,9 @@ Fatia 4: construir a skill `mei-rotina` (C4).
 - Feito: skill `pix-conciliacao` completa — `SKILL.md`, `README.md`, `scripts/conciliar.mjs` (`parseExtratoCSV`, `parseExtratoOFX`, `parseVendasCSV`, `conciliar`, `gerarRelatorio` + CLI com `--tolerancia-valor`/`--tolerancia-dias`), `scripts/conciliar.test.mjs`, exemplos fictícios (`vendas.csv`, `extrato.csv` com uma duplicata proposital, `extrato.ofx`). CSV e OFX parseados sem dependência nova — regex simples é suficiente e mais barato que adicionar uma lib só para isso (diferente do XML da NF-e, que é hierárquico de verdade).
 - Verificação rodada: `vitest run` → 18 testes no total (8 novos desta fatia), todos passando. CLI rodado manualmente 3 vezes (sem tolerância, com `--tolerancia-dias 1`, lendo `.ofx`) com saída conferida à mão. `pnpm --filter skills-brasil validar skills/pix-conciliacao` → ✅. `CATALOGO.md` regenerado com as 2 skills. `pnpm verificar` da raiz → exit 0.
 - Problemas: nenhum bug — só precisei rodar `biome check --write .` uma vez para formatação.
+
+### 2026-12-09 — Fatia 4
+- Feito: skill `mei-rotina` completa — `SKILL.md` (com tabela de valores e fontes), `README.md`, `scripts/mei.mjs` (`calcularLimiteUsado`, `projetarFaturamentoAnual`, `proximoVencimentoDAS`, `proximoPrazoDASNSimei`, checklists mensal/anual, `gerarRelatorio` + CLI), `scripts/mei.test.mjs`, `exemplos/exemplo-1.md`.
+- Pesquisa feita antes de escrever qualquer valor (Lei 4): limite de faturamento (R$ 81.000) e prazo da DASN-Simei (31/05) confirmados numa nota oficial da Receita Federal em gov.br; valores do DAS (R$ 82,05 / 86,05 / 87,05) só encontrados em agregadores contábeis, não em fonte .gov.br direta — por isso ficam explicitamente `[VERIFICAR]` no código e no SKILL.md, com instrução de conferir no App MEI/Portal do Simples Nacional.
+- Verificação rodada: `vitest run` → 29 testes no total (11 novos desta fatia), todos passando. CLI rodado manualmente duas vezes (faturamento dentro do limite e estourando a tolerância) com saída conferida à mão, incluindo os próximos prazos calculados a partir da data real de hoje (2026-12-09 → próximo DAS 2026-12-20, próxima DASN-Simei 2027-05-31, ambos corretos). `pnpm --filter skills-brasil validar skills/mei-rotina` → ✅. `CATALOGO.md` regenerado com as 3 skills. `pnpm verificar` da raiz → exit 0.
+- Problemas: nenhum.
