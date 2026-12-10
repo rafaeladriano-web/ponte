@@ -7,14 +7,27 @@ import lighthouse from "lighthouse";
 import desktopConfig from "lighthouse/core/config/desktop-config.js";
 import type { ResultadoLighthouse } from "./tipos.js";
 
-function extrairScores(
-  categorias: Record<string, { score: number | null }>,
-): ResultadoLighthouse {
+interface LhrMinimo {
+  categories: Record<string, { score: number | null }>;
+  audits: Record<
+    string,
+    { numericValue?: number; details?: { data?: string } }
+  >;
+}
+
+function extrairScores(lhr: LhrMinimo): ResultadoLighthouse {
+  const speedIndexMs = lhr.audits["speed-index"]?.numericValue;
+  const screenshotData = lhr.audits["final-screenshot"]?.details?.data;
   return {
-    performance: categorias.performance?.score ?? 0,
-    acessibilidade: categorias.accessibility?.score ?? 0,
-    boasPraticas: categorias["best-practices"]?.score ?? 0,
-    seo: categorias.seo?.score ?? 0,
+    performance: lhr.categories.performance?.score ?? 0,
+    acessibilidade: lhr.categories.accessibility?.score ?? 0,
+    boasPraticas: lhr.categories["best-practices"]?.score ?? 0,
+    seo: lhr.categories.seo?.score ?? 0,
+    tempoCarregamentoSegundos:
+      typeof speedIndexMs === "number"
+        ? Math.round(speedIndexMs / 100) / 10
+        : null,
+    screenshot: screenshotData ?? null,
   };
 }
 
@@ -45,8 +58,8 @@ export async function auditarComLighthouse(
       throw new Error("Lighthouse não retornou resultado (modo desktop).");
 
     return {
-      mobile: extrairScores(resultadoMobile.lhr.categories),
-      desktop: extrairScores(resultadoDesktop.lhr.categories),
+      mobile: extrairScores(resultadoMobile.lhr as unknown as LhrMinimo),
+      desktop: extrairScores(resultadoDesktop.lhr as unknown as LhrMinimo),
     };
   } finally {
     await chrome.kill();

@@ -1,7 +1,7 @@
 # Progresso — Projeto 21: Raio-X de Sites
 
 ## Próximo passo
-Fatia 3: relatório HTML em linguagem simples (C3).
+Fatia 3, em andamento: `auditarComLighthouse` já devolve `tempoCarregamentoSegundos` (Speed Index, real) e `screenshot` (data URI real do "final-screenshot" do Lighthouse) além das 4 notas — confirmado com teste passando. **Falta ainda**: `src/relatorio.ts` com `calcularNota()`, `identificarProblemas()` (até 5, por gravidade) e `gerarRelatorioHTML()` (nota 0-10, problemas em linguagem simples, screenshot embutido, comparação antes/depois estimada a partir do tempo de carregamento) + o teste que confere que nenhum termo técnico aparece sem explicação ao lado (lista de termos a definir: HTTPS, SEO, Lighthouse, mobile-friendly, robots.txt, viewport).
 
 ## Fatias
 | # | Fatia | Status | Data |
@@ -28,3 +28,9 @@ Fatia 3: relatório HTML em linguagem simples (C3).
 - Feito: `src/servidor-fixtures.ts` (servidor HTTP estático mínimo só para testes), 5 fixtures em `fixtures/` (`site-bom`, `site-sem-mobile`, `site-link-quebrado` com `robots.txt`, `site-sem-contato`, `site-sem-privacidade`). `src/tipos.ts` (tipos compartilhados). `src/checagens.ts` (mobile-friendly, HTTPS, indício de privacidade, negócio local — tudo heurística de regex). `src/lighthouse.ts` (auditoria real desktop+mobile via `chrome-launcher`). `src/robots.ts` + `src/links.ts` (verificação de links quebrados, profundidade 2, limite de requisições, respeitando `robots.txt`).
 - Verificação rodada: `pnpm --filter raio-x-sites verificar` → `tsc --noEmit` + `vitest run`, 4 arquivos de teste, 8 testes, todos passando (inclui 1 teste real contra o Lighthouse rodando de verdade, ~20s). `pnpm verificar` da raiz → exit 0 (skills-brasil 29 testes + raio-x-sites 8 testes).
 - Problemas: `tsc --noEmit` pegou um erro real de tipos em `servidor-fixtures.ts` (`req.url?.split("?")[0]` pode ser `undefined` sob `noUncheckedIndexedAccess` — corrigido com `?? "/"`.
+
+### 2026-12-09 — Fatia 3 (parcial, pausado aqui)
+- Feito: `tipos.ts` ganhou `tempoCarregamentoSegundos` e `screenshot` em `ResultadoLighthouse`; `lighthouse.ts` agora extrai o Speed Index (`audits["speed-index"].numericValue`) e o screenshot final (`audits["final-screenshot"].details.data`) de cada auditoria, além das 4 notas.
+- Verificação rodada: teste de `lighthouse.test.ts` estendido para confirmar os dois campos novos vêm preenchidos de verdade (não `null`, screenshot bate com `data:image/...`) — passou. `pnpm verificar` da raiz → exit 0 (29 + 8 testes).
+- Problemas: nenhum.
+- **Para a próxima sessão retomar exatamente daqui**: criar `src/relatorio.ts` (ver "Próximo passo" acima) e seus testes, depois seguir para a fatia 4 (proposta + PDF) e fatia 5 (CLI + lote). Nada commitado ainda além do que está descrito aqui é código real e testado — só falta o relatório, a proposta/PDF e o CLI.

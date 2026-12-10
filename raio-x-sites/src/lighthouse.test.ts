@@ -30,5 +30,9 @@ describe("auditarComLighthouse", () => {
         expect(nota).toBeLessThanOrEqual(1);
       }
     }
+
+    expect(resultado.mobile.tempoCarregamentoSegundos).not.toBeNull();
+    expect(resultado.mobile.tempoCarregamentoSegundos).toBeGreaterThan(0);
+    expect(resultado.mobile.screenshot).toMatch(/^data:image\//);
   }, 60000);
 });

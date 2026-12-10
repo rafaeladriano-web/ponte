@@ -3,6 +3,10 @@ export interface ResultadoLighthouse {
   acessibilidade: number;
   boasPraticas: number;
   seo: number;
+  /** Tempo estimado de carregamento (Speed Index), em segundos. */
+  tempoCarregamentoSegundos: number | null;
+  /** Screenshot final da página, como data URI (jpeg), se o Lighthouse gerou uma. */
+  screenshot: string | null;
 }
 
 export interface ChecagensHeuristicas {
