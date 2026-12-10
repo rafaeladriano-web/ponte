@@ -17,7 +17,7 @@ As `scripts/` de cada skill são **JavaScript puro (`.mjs`)**, não TypeScript �
 |---|---|---|---|
 | C1 | Estrutura da coleção + validador + modelo de skill | `skills/`, `scripts/validar-skill.mjs`, `modelo-de-skill/` presentes; validador roda e acusa skill quebrada de propósito | ✅ |
 | C2 | `nfe-leitor` funciona offline | `vitest run` nos testes da skill, com XMLs de NF-e **fictícios** em `exemplos/` | ✅ |
-| C3 | `pix-conciliacao` funciona offline | `vitest run` cruzando extrato (CSV/OFX) fictício com lista de vendas fictícia | ⬜ |
+| C3 | `pix-conciliacao` funciona offline | `vitest run` cruzando extrato (CSV/OFX) fictício com lista de vendas fictícia | ✅ |
 | C4 | `mei-rotina` com valores/prazos marcados e fonte citada | Checklist + calculadora; todo valor fiscal com `[VERIFICAR: fonte, data]`; testes da calculadora passando | ⬜ |
 | C5 | `CATALOGO.md` gerado automaticamente | `pnpm --filter skills-brasil catalogo` regenera e bate com as 3 skills existentes | ⬜ |
 | C6 | Validador roda no CI | Chamado a partir do `verificar` do pacote (incluído em C1) e também documentado para rodar manualmente | ⬜ |

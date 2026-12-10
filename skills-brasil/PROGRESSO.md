@@ -1,13 +1,14 @@
 # Progresso — Projeto 08: Skills Brasil
 
 ## Próximo passo
-Fatia 3: construir a skill `pix-conciliacao` (C3).
+Fatia 4: construir a skill `mei-rotina` (C4).
 
 ## Fatias
 | # | Fatia | Status | Data |
 |---|---|---|---|
 | 1 | Estrutura da coleção + validador + modelo de skill (C1) | ✅ | 2026-12-05 |
 | 2 | `nfe-leitor` (C2) | ✅ | 2026-12-09 |
+| 3 | `pix-conciliacao` (C3) | ✅ | 2026-12-09 |
 | 3 | `pix-conciliacao` (C3) | ⬜ | |
 | 4 | `mei-rotina` (C4) | ⬜ | |
 | 5 | Catálogo + guia de contribuição + issues do backlog (C5, C6, C7, C8) | ⬜ | |
@@ -33,3 +34,8 @@ Fatia 3: construir a skill `pix-conciliacao` (C3).
 - Feito: skill `nfe-leitor` completa — `SKILL.md`, `README.md`, `scripts/ler-nfe.mjs` (`lerNFe`, `gerarResumo`, `gerarCSV` + CLI), `scripts/ler-nfe.test.mjs`, dois XMLs fictícios em `exemplos/` (um com `nfeProc` e 2 itens, outro sem envelope e 1 item só, pra testar a normalização de `det` único-vs-array). Dependência nova: `fast-xml-parser@5.12.1` (versão confirmada no npm — Lei 4), escolhida em vez de parsing manual por regex, que seria frágil para XML.
 - Verificação rodada: `vitest run` → 10 testes, todos passando. CLI rodado manualmente de ponta a ponta (`node scripts/ler-nfe.mjs exemplos/*.xml --csv saida.csv`) → resumo e CSV corretos. `pnpm --filter skills-brasil validar skills/nfe-leitor` → ✅. `pnpm --filter skills-brasil catalogo` → `CATALOGO.md` atualizado com a skill. `pnpm verificar` da raiz → exit 0.
 - Problemas (real, pego pela prova de ponta a ponta — Lei 3): o padrão `if (import.meta.url === \`file://${process.argv[1]}\`)` usado para detectar "rodando como CLI" **não funciona no Windows** — `process.argv[1]` vem com barras invertidas (`C:\...`) e `import.meta.url` sempre usa barras normais (`file:///C:/...`), então a comparação nunca batia e o CLI não fazia nada (nem erro, nem saída). Corrigido com `pathToFileURL(process.argv[1]).href`, que normaliza certo nos dois sistemas. O mesmo bug existia no `modelo-de-skill/scripts/exemplo.mjs` (o template!) — corrigido lá também, para não propagar o bug pra toda skill futura copiada dele. `scripts/novo-projeto.mjs` (raiz) não tinha esse problema porque não usa esse padrão.
+
+### 2026-12-09 — Fatia 3
+- Feito: skill `pix-conciliacao` completa — `SKILL.md`, `README.md`, `scripts/conciliar.mjs` (`parseExtratoCSV`, `parseExtratoOFX`, `parseVendasCSV`, `conciliar`, `gerarRelatorio` + CLI com `--tolerancia-valor`/`--tolerancia-dias`), `scripts/conciliar.test.mjs`, exemplos fictícios (`vendas.csv`, `extrato.csv` com uma duplicata proposital, `extrato.ofx`). CSV e OFX parseados sem dependência nova — regex simples é suficiente e mais barato que adicionar uma lib só para isso (diferente do XML da NF-e, que é hierárquico de verdade).
+- Verificação rodada: `vitest run` → 18 testes no total (8 novos desta fatia), todos passando. CLI rodado manualmente 3 vezes (sem tolerância, com `--tolerancia-dias 1`, lendo `.ofx`) com saída conferida à mão. `pnpm --filter skills-brasil validar skills/pix-conciliacao` → ✅. `CATALOGO.md` regenerado com as 2 skills. `pnpm verificar` da raiz → exit 0.
+- Problemas: nenhum bug — só precisei rodar `biome check --write .` uma vez para formatação.
