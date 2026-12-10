@@ -19,10 +19,10 @@ As `scripts/` de cada skill são **JavaScript puro (`.mjs`)**, não TypeScript �
 | C2 | `nfe-leitor` funciona offline | `vitest run` nos testes da skill, com XMLs de NF-e **fictícios** em `exemplos/` | ✅ |
 | C3 | `pix-conciliacao` funciona offline | `vitest run` cruzando extrato (CSV/OFX) fictício com lista de vendas fictícia | ✅ |
 | C4 | `mei-rotina` com valores/prazos marcados e fonte citada | Checklist + calculadora; todo valor fiscal com `[VERIFICAR: fonte, data]`; testes da calculadora passando | ✅ |
-| C5 | `CATALOGO.md` gerado automaticamente | `pnpm --filter skills-brasil catalogo` regenera e bate com as 3 skills existentes | ⬜ |
-| C6 | Validador roda no CI | Chamado a partir do `verificar` do pacote (incluído em C1) e também documentado para rodar manualmente | ⬜ |
-| C7 | `COMO-CRIAR-UMA-SKILL.md` | Presente, com modelo pronto (`modelo-de-skill/`) | ⬜ |
-| C8 | Backlog em issues | 6 issues abertas no GitHub (`icms-defesa-roteiro`, `hotmart-funil`, `correios-frete`, `lgpd-checklist`, `boleto-leitor`, `simples-nacional-calculo`) — depende do repositório remoto, feito com confirmação do Rafael por ser conteúdo público | ⬜ |
+| C5 | `CATALOGO.md` gerado automaticamente | `pnpm --filter skills-brasil catalogo` regenera e bate com as 3 skills existentes | ✅ |
+| C6 | Validador roda no CI | Chamado a partir do `verificar` do pacote (incluído em C1) e também documentado para rodar manualmente | ✅ |
+| C7 | `COMO-CRIAR-UMA-SKILL.md` | Presente, com modelo pronto (`modelo-de-skill/`) | ✅ |
+| C8 | Backlog em issues | 6 issues abertas no GitHub (`icms-defesa-roteiro`, `hotmart-funil`, `correios-frete`, `lgpd-checklist`, `boleto-leitor`, `simples-nacional-calculo`) | ✅ |
 
 Legenda: ⬜ pendente · ✅ comprovado (com evidência) · ❌ não cumprido (com motivo)
 

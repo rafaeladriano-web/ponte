@@ -1,7 +1,7 @@
 # Progresso — Projeto 08: Skills Brasil
 
 ## Próximo passo
-Fatia 5: `CATALOGO.md` final (já regenerado — só conferir), `COMO-CRIAR-UMA-SKILL.md` (já existe desde a fatia 1), e as 6 issues do backlog no GitHub (C8) — a única parte desta fatia que falta.
+Projeto 08 (Skills Brasil) **entregue** — ver `RELATORIO-FINAL.md`, todos os 8 critérios ✅. Próximo projeto do roadmap: 21-raio-x-sites (ou 19/01, por `ROADMAP.md` da raiz).
 
 ## Fatias
 | # | Fatia | Status | Data |
@@ -10,6 +10,7 @@ Fatia 5: `CATALOGO.md` final (já regenerado — só conferir), `COMO-CRIAR-UMA-
 | 2 | `nfe-leitor` (C2) | ✅ | 2026-12-09 |
 | 3 | `pix-conciliacao` (C3) | ✅ | 2026-12-09 |
 | 4 | `mei-rotina` (C4) | ✅ | 2026-12-09 |
+| 5 | Catálogo + guia de contribuição + issues do backlog (C5, C6, C7, C8) | ✅ | 2026-12-09 |
 | 3 | `pix-conciliacao` (C3) | ⬜ | |
 | 4 | `mei-rotina` (C4) | ⬜ | |
 | 5 | Catálogo + guia de contribuição + issues do backlog (C5, C6, C7, C8) | ⬜ | |
@@ -46,3 +47,8 @@ Fatia 5: `CATALOGO.md` final (já regenerado — só conferir), `COMO-CRIAR-UMA-
 - Pesquisa feita antes de escrever qualquer valor (Lei 4): limite de faturamento (R$ 81.000) e prazo da DASN-Simei (31/05) confirmados numa nota oficial da Receita Federal em gov.br; valores do DAS (R$ 82,05 / 86,05 / 87,05) só encontrados em agregadores contábeis, não em fonte .gov.br direta — por isso ficam explicitamente `[VERIFICAR]` no código e no SKILL.md, com instrução de conferir no App MEI/Portal do Simples Nacional.
 - Verificação rodada: `vitest run` → 29 testes no total (11 novos desta fatia), todos passando. CLI rodado manualmente duas vezes (faturamento dentro do limite e estourando a tolerância) com saída conferida à mão, incluindo os próximos prazos calculados a partir da data real de hoje (2026-12-09 → próximo DAS 2026-12-20, próxima DASN-Simei 2027-05-31, ambos corretos). `pnpm --filter skills-brasil validar skills/mei-rotina` → ✅. `CATALOGO.md` regenerado com as 3 skills. `pnpm verificar` da raiz → exit 0.
 - Problemas: nenhum.
+
+### 2026-12-09 — Fatia 5 (entrega do Projeto 08)
+- Feito: `CATALOGO.md` final conferido (3 skills). `COMO-CRIAR-UMA-SKILL.md` e `modelo-de-skill/` já existiam desde a fatia 1 (C7). Validador já roda como parte de `pnpm verificar` (C6). Criadas as 6 issues de backlog no GitHub (`rafaeladriano-web/ponte`): #1 icms-defesa-roteiro, #2 hotmart-funil, #3 boleto-leitor, #4 simples-nacional-calculo, #5 correios-frete, #6 lgpd-checklist.
+- Verificação rodada: `pnpm verificar` da raiz → exit 0 (29 testes). As 6 issues conferidas via `https://github.com/rafaeladriano-web/ponte/issues` → 5 resultados antes de uma correção, 6 depois (ver Problemas).
+- Problemas: ao criar as issues em lote (navegar para a URL pré-preenchida + clicar em "Create" várias vezes seguidas), duas submissões não registraram — provavelmente o clique mirou o botão antes da página nova terminar de carregar. Resultado: `correios-frete` e `simples-nacional-calculo` ficaram faltando na primeira checagem (só 3 de 6 existiam). Corrigido refazendo uma por vez, sempre conferindo o resultado antes de seguir para a próxima — lição: não presumir que um clique após `navigate` numa página nova chegou a tempo, sempre confirmar.
