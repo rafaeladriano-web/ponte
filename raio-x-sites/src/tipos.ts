@@ -1,0 +1,48 @@
+export interface ResultadoLighthouse {
+  performance: number;
+  acessibilidade: number;
+  boasPraticas: number;
+  seo: number;
+}
+
+export interface ChecagensHeuristicas {
+  mobileFriendly: boolean;
+  https: boolean;
+  temIndicioDePrivacidade: boolean;
+  negocioLocal: {
+    telefoneClicavel: boolean;
+    endereco: boolean;
+    horario: boolean;
+    mapa: boolean;
+  };
+}
+
+export interface LinkQuebrado {
+  url: string;
+  status: number;
+  encontradoEm: string;
+}
+
+export interface ResultadoLinks {
+  totalVerificados: number;
+  quebrados: LinkQuebrado[];
+  bloqueadosPorRobots: string[];
+}
+
+export interface Problema {
+  titulo: string;
+  explicacao: string;
+  gravidade: "alta" | "media" | "baixa";
+}
+
+export interface RelatorioSite {
+  url: string;
+  negocio: string;
+  geradoEm: string;
+  nota: number;
+  desktop: ResultadoLighthouse;
+  mobile: ResultadoLighthouse;
+  heuristicas: ChecagensHeuristicas;
+  links: ResultadoLinks;
+  problemas: Problema[];
+}
