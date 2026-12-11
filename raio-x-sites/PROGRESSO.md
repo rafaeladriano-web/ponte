@@ -1,14 +1,14 @@
 # Progresso — Projeto 21: Raio-X de Sites
 
 ## Próximo passo
-Fatia 3, em andamento: `auditarComLighthouse` já devolve `tempoCarregamentoSegundos` (Speed Index, real) e `screenshot` (data URI real do "final-screenshot" do Lighthouse) além das 4 notas — confirmado com teste passando. **Falta ainda**: `src/relatorio.ts` com `calcularNota()`, `identificarProblemas()` (até 5, por gravidade) e `gerarRelatorioHTML()` (nota 0-10, problemas em linguagem simples, screenshot embutido, comparação antes/depois estimada a partir do tempo de carregamento) + o teste que confere que nenhum termo técnico aparece sem explicação ao lado (lista de termos a definir: HTTPS, SEO, Lighthouse, mobile-friendly, robots.txt, viewport).
+Fatia 4: proposta precificada a partir de `precos.yaml` + geração de PDF via `puppeteer-core` (C4).
 
 ## Fatias
 | # | Fatia | Status | Data |
 |---|---|---|---|
 | 1 | Lighthouse (desktop+mobile) + mobile-friendly + HTTPS + fixtures (C1) | ✅ | 2026-12-09 |
 | 2 | Links quebrados (robots.txt + limite) + negócio local (C2) | ✅ | 2026-12-09 |
-| 3 | Relatório HTML em linguagem simples (C3) | ⬜ | |
+| 3 | Relatório HTML em linguagem simples (C3) | ✅ | 2026-12-10 |
 | 4 | Proposta precificada + PDF (C4) | ⬜ | |
 | 5 | CLI + modo lote (C5, C6) | ⬜ | |
 
@@ -34,3 +34,8 @@ Fatia 3, em andamento: `auditarComLighthouse` já devolve `tempoCarregamentoSegu
 - Verificação rodada: teste de `lighthouse.test.ts` estendido para confirmar os dois campos novos vêm preenchidos de verdade (não `null`, screenshot bate com `data:image/...`) — passou. `pnpm verificar` da raiz → exit 0 (29 + 8 testes).
 - Problemas: nenhum.
 - **Para a próxima sessão retomar exatamente daqui**: criar `src/relatorio.ts` (ver "Próximo passo" acima) e seus testes, depois seguir para a fatia 4 (proposta + PDF) e fatia 5 (CLI + lote). Nada commitado ainda além do que está descrito aqui é código real e testado — só falta o relatório, a proposta/PDF e o CLI.
+
+### 2026-12-10 — Fatia 3 (concluída)
+- Feito: `src/relatorio.ts` — `calcularNota()` (combina as 8 notas do Lighthouse com penalidades por mobile/HTTPS/privacidade/negócio local/links quebrados, sempre entre 0 e 10), `identificarProblemas()` (até 5, ordenados por gravidade, cada um com explicação em linguagem simples e todo termo técnico — HTTPS, Lighthouse, SEO, viewport — com explicação entre parênteses logo ao lado), `montarRelatorio()` e `gerarRelatorioHTML()` (documento HTML autocontido com nota, screenshot real do Lighthouse, problemas, comparação "hoje vs. se corrigido" estimada a partir do tempo de carregamento, e os números por trás do capô).
+- Verificação rodada: `vitest run src/relatorio.test.ts` → 9 testes, incluindo um que varre o HTML gerado procurando cada termo técnico e conferindo que tem "(" nos 6 caracteres seguintes (prova objetiva do critério "nenhum termo técnico sem explicação ao lado", não só uma alegação). `pnpm --filter raio-x-sites verificar` (tsc + vitest) → 17 testes, exit 0. `pnpm verificar` da raiz → exit 0 (29 + 17 testes).
+- Problemas: nenhum — passou na primeira tentativa.
