@@ -1,3 +1,4 @@
+import type { Proposta } from "./proposta.js";
 import type {
   ChecagensHeuristicas,
   Problema,
@@ -5,6 +6,28 @@ import type {
   ResultadoLighthouse,
   ResultadoLinks,
 } from "./tipos.js";
+
+function formatarMoeda(valor: number): string {
+  return valor.toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
+}
+
+function gerarSecaoProposta(proposta: Proposta): string {
+  if (proposta.itens.length === 0) return "";
+  const linhas = proposta.itens
+    .map(
+      (i) =>
+        `<tr><td>${i.servico}</td><td style="text-align:right">${formatarMoeda(i.preco)}</td><td style="text-align:right">${i.prazoDias} dia(s)</td></tr>`,
+    )
+    .join("\n");
+  return `
+  <h2>Proposta</h2>
+  <table style="width:100%;border-collapse:collapse" cellpadding="6">
+    <thead><tr style="border-bottom:1px solid #ccc"><th style="text-align:left">Serviço</th><th style="text-align:right">Preço</th><th style="text-align:right">Prazo</th></tr></thead>
+    <tbody>${linhas}</tbody>
+    <tfoot><tr style="border-top:2px solid #333;font-weight:bold"><td>Total</td><td style="text-align:right">${formatarMoeda(proposta.total)}</td><td style="text-align:right">${proposta.prazoTotalDias} dia(s)</td></tr></tfoot>
+  </table>
+  <p style="color:#888;font-size:13px">Preços de ponto de partida, editáveis em precos.yaml — não é uma tabela de mercado pesquisada.</p>`;
+}
 
 export interface DadosParaRelatorio {
   url: string;
@@ -171,8 +194,11 @@ export function montarRelatorio(dados: DadosParaRelatorio): RelatorioSite {
   };
 }
 
-/** Gera o relatório em HTML, autocontido, em linguagem simples. */
-export function gerarRelatorioHTML(relatorio: RelatorioSite): string {
+/** Gera o relatório em HTML, autocontido, em linguagem simples. `proposta` é opcional. */
+export function gerarRelatorioHTML(
+  relatorio: RelatorioSite,
+  proposta?: Proposta,
+): string {
   const screenshotHtml = relatorio.mobile.screenshot
     ? `<img src="${relatorio.mobile.screenshot}" alt="Captura de tela do site no celular" style="max-width:280px;border:1px solid #ddd;border-radius:8px" />`
     : "";
@@ -216,6 +242,7 @@ export function gerarRelatorioHTML(relatorio: RelatorioSite): string {
 
   <h2>O que isso significa na prática</h2>
   ${comparacao}
+  ${proposta ? gerarSecaoProposta(proposta) : ""}
 
   <h2>Por baixo do capô (para quem quiser conferir)</h2>
   <ul>

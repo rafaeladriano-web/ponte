@@ -1,0 +1,35 @@
+# Preço sugerido por problema encontrado. Edite à vontade — são só sugestões
+# de ponto de partida, não uma tabela oficial de mercado (Lei 4: isto não é
+# um valor de mercado pesquisado, é um palpite inicial editável).
+site-nao-adapta-celular:
+  servico: "Deixar o site responsivo para celular"
+  preco: 350
+  prazo_dias: 3
+site-sem-https:
+  servico: "Configurar certificado HTTPS"
+  preco: 150
+  prazo_dias: 1
+site-lento:
+  servico: "Otimizar velocidade de carregamento"
+  preco: 300
+  prazo_dias: 3
+links-quebrados:
+  servico: "Corrigir os links quebrados"
+  preco: 100
+  prazo_dias: 1
+acessibilidade:
+  servico: "Melhorias de acessibilidade"
+  preco: 250
+  prazo_dias: 2
+seo-baixo:
+  servico: "Otimização básica de SEO"
+  preco: 300
+  prazo_dias: 3
+info-negocio-faltando:
+  servico: "Adicionar telefone, endereço, horário e mapa"
+  preco: 120
+  prazo_dias: 1
+sem-privacidade:
+  servico: "Adicionar política de privacidade e aviso de cookies"
+  preco: 150
+  prazo_dias: 1

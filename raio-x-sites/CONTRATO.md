@@ -22,7 +22,7 @@ Freelancers e iniciantes que querem vender serviço de site para negócios locai
 | C1 | Auditoria Lighthouse + mobile + HTTPS rodando contra sites locais fictícios | `vitest run` contra `fixtures/` (um bom, quatro com problema) | ✅ |
 | C2 | Verificador de links respeita `robots.txt` e limite de requisições; itens de negócio local (telefone/WhatsApp clicável, endereço, horário, mapa) detectados | Testes com fixtures contendo link quebrado e `robots.txt` restritivo | ✅ |
 | C3 | Relatório HTML em linguagem simples (nota 0-10, 5 problemas, sem termo técnico sem explicação) | Teste com lista de termos técnicos proibidos sem explicação ao lado | ✅ |
-| C4 | Proposta precificada a partir de `precos.yaml` + PDF gerado sem erro | Teste de soma + teste gerando PDF de verdade e conferindo que o arquivo existe e não está vazio | ⬜ |
+| C4 | Proposta precificada a partir de `precos.yaml` + PDF gerado sem erro | Teste de soma + teste gerando PDF de verdade e conferindo que o arquivo existe e não está vazio | ✅ |
 | C5 | CLI `raio-x analisar <url> --negocio "Nome"` funciona de ponta a ponta contra uma fixture local | Rodado manualmente, saída conferida | ⬜ |
 | C6 | Modo lote (lista de sites próprios) | Teste com lista de 2+ URLs fictícias | ⬜ |
 

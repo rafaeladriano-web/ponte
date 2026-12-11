@@ -1,7 +1,7 @@
 # Progresso — Projeto 21: Raio-X de Sites
 
 ## Próximo passo
-Fatia 4: proposta precificada a partir de `precos.yaml` + geração de PDF via `puppeteer-core` (C4).
+Fatia 5: CLI `raio-x analisar <url> --negocio "Nome"` + modo lote (C5, C6) — a última fatia do projeto.
 
 ## Fatias
 | # | Fatia | Status | Data |
@@ -9,7 +9,7 @@ Fatia 4: proposta precificada a partir de `precos.yaml` + geração de PDF via `
 | 1 | Lighthouse (desktop+mobile) + mobile-friendly + HTTPS + fixtures (C1) | ✅ | 2026-12-09 |
 | 2 | Links quebrados (robots.txt + limite) + negócio local (C2) | ✅ | 2026-12-09 |
 | 3 | Relatório HTML em linguagem simples (C3) | ✅ | 2026-12-10 |
-| 4 | Proposta precificada + PDF (C4) | ⬜ | |
+| 4 | Proposta precificada + PDF (C4) | ✅ | 2026-12-10 |
 | 5 | CLI + modo lote (C5, C6) | ⬜ | |
 
 ## Decisões
@@ -39,3 +39,8 @@ Fatia 4: proposta precificada a partir de `precos.yaml` + geração de PDF via `
 - Feito: `src/relatorio.ts` — `calcularNota()` (combina as 8 notas do Lighthouse com penalidades por mobile/HTTPS/privacidade/negócio local/links quebrados, sempre entre 0 e 10), `identificarProblemas()` (até 5, ordenados por gravidade, cada um com explicação em linguagem simples e todo termo técnico — HTTPS, Lighthouse, SEO, viewport — com explicação entre parênteses logo ao lado), `montarRelatorio()` e `gerarRelatorioHTML()` (documento HTML autocontido com nota, screenshot real do Lighthouse, problemas, comparação "hoje vs. se corrigido" estimada a partir do tempo de carregamento, e os números por trás do capô).
 - Verificação rodada: `vitest run src/relatorio.test.ts` → 9 testes, incluindo um que varre o HTML gerado procurando cada termo técnico e conferindo que tem "(" nos 6 caracteres seguintes (prova objetiva do critério "nenhum termo técnico sem explicação ao lado", não só uma alegação). `pnpm --filter raio-x-sites verificar` (tsc + vitest) → 17 testes, exit 0. `pnpm verificar` da raiz → exit 0 (29 + 17 testes).
 - Problemas: nenhum — passou na primeira tentativa.
+
+### 2026-12-10 — Fatia 4
+- Feito: `precos.yaml` (8 serviços, com aviso de que são preços de ponto de partida editáveis, não pesquisa de mercado — Lei 4). `src/proposta.ts` (`carregarPrecos` valida o YAML e dá erro claro se faltar campo; `gerarProposta` soma preço e prazo dos problemas com entrada correspondente, e não trava quando um problema não tem preço cadastrado — entra em `semPreco`). `src/pdf.ts` (`gerarPDF`, via `puppeteer-core` + `chrome-launcher.getChromePath()` — mesmo Chrome local do Lighthouse, sem baixar Chromium). `relatorio.ts` ganhou uma seção de proposta opcional em `gerarRelatorioHTML(relatorio, proposta?)`.
+- Verificação rodada: `vitest run` → 5 testes novos (3 de proposta, 1 real de PDF que confere a assinatura binária `%PDF-` do arquivo gerado — não só que ele existe). `pnpm --filter raio-x-sites verificar` (tsc + vitest) → 22 testes, exit 0. `pnpm verificar` da raiz → exit 0 (29 + 22).
+- Problemas: nenhum — passou de primeira, incluindo o PDF real gerado pelo Chrome local.
