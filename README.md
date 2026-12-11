@@ -47,7 +47,7 @@ Se `pnpm verificar` passar, o repositório está pronto. Para criar um projeto n
 | 18 | [Simulador de Cliente](prompts/18-simulador-cliente.md) | Aprender | ⬜ |
 | 19 | [Kit Agência de Bairro](prompts/19-kit-agencia-bairro.md) | Ganhar | ⬜ |
 | 20 | [Arbitragem de Idioma](prompts/20-arbitragem-idioma.md) | Ganhar | ⬜ |
-| 21 | [Raio-X de Sites](prompts/21-raio-x-sites.md) | Ganhar | 🔄 |
+| 21 | [Raio-X de Sites](prompts/21-raio-x-sites.md) | Ganhar | ✅ |
 | 22 | [Primeiro PR](prompts/22-primeiro-pr.md) | Entrar | ⬜ |
 
 Legenda: ⬜ não iniciado · 🔄 em andamento · ✅ pronto. Veja a ordem recomendada em [ROADMAP.md](ROADMAP.md).

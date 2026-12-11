@@ -49,7 +49,7 @@ If `pnpm verify` passes, the repo is ready. To scaffold a new project: `pnpm new
 | 18 | [Client Simulator](prompts/18-simulador-cliente.md) | Learn | ⬜ |
 | 19 | [Neighborhood Agency Kit](prompts/19-kit-agencia-bairro.md) | Earn | ⬜ |
 | 20 | [Language Arbitrage](prompts/20-arbitragem-idioma.md) | Earn | ⬜ |
-| 21 | [Website X-Ray](prompts/21-raio-x-sites.md) | Earn | 🔄 |
+| 21 | [Website X-Ray](prompts/21-raio-x-sites.md) | Earn | ✅ |
 | 22 | [First PR](prompts/22-primeiro-pr.md) | Get in | ⬜ |
 
 Legend: ⬜ not started · 🔄 in progress · ✅ done. Recommended order in [ROADMAP.md](ROADMAP.md).

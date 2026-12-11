@@ -1,7 +1,7 @@
 # Progresso — Projeto 21: Raio-X de Sites
 
 ## Próximo passo
-Fatia 5: CLI `raio-x analisar <url> --negocio "Nome"` + modo lote (C5, C6) — a última fatia do projeto.
+Projeto 21 (Raio-X de Sites) **entregue** — ver `RELATORIO-FINAL.md`, todos os 6 critérios ✅.
 
 ## Fatias
 | # | Fatia | Status | Data |
@@ -10,7 +10,7 @@ Fatia 5: CLI `raio-x analisar <url> --negocio "Nome"` + modo lote (C5, C6) — a
 | 2 | Links quebrados (robots.txt + limite) + negócio local (C2) | ✅ | 2026-12-09 |
 | 3 | Relatório HTML em linguagem simples (C3) | ✅ | 2026-12-10 |
 | 4 | Proposta precificada + PDF (C4) | ✅ | 2026-12-10 |
-| 5 | CLI + modo lote (C5, C6) | ⬜ | |
+| 5 | CLI + modo lote (C5, C6) | ✅ | 2026-12-10 |
 
 ## Decisões
 - 2026-12-09 — Lighthouse roda com o Chrome já instalado na máquina via `chrome-launcher` (encontrado automaticamente), não baixa um Chromium extra — confirmado com um smoke test manual antes de construir em cima disso (Lei 3).
@@ -44,3 +44,9 @@ Fatia 5: CLI `raio-x analisar <url> --negocio "Nome"` + modo lote (C5, C6) — a
 - Feito: `precos.yaml` (8 serviços, com aviso de que são preços de ponto de partida editáveis, não pesquisa de mercado — Lei 4). `src/proposta.ts` (`carregarPrecos` valida o YAML e dá erro claro se faltar campo; `gerarProposta` soma preço e prazo dos problemas com entrada correspondente, e não trava quando um problema não tem preço cadastrado — entra em `semPreco`). `src/pdf.ts` (`gerarPDF`, via `puppeteer-core` + `chrome-launcher.getChromePath()` — mesmo Chrome local do Lighthouse, sem baixar Chromium). `relatorio.ts` ganhou uma seção de proposta opcional em `gerarRelatorioHTML(relatorio, proposta?)`.
 - Verificação rodada: `vitest run` → 5 testes novos (3 de proposta, 1 real de PDF que confere a assinatura binária `%PDF-` do arquivo gerado — não só que ele existe). `pnpm --filter raio-x-sites verificar` (tsc + vitest) → 22 testes, exit 0. `pnpm verificar` da raiz → exit 0 (29 + 22).
 - Problemas: nenhum — passou de primeira, incluindo o PDF real gerado pelo Chrome local.
+
+### 2026-12-10 — Fatia 5 (entrega do Projeto 21)
+- Feito: `src/analisar.ts` (`analisarSite` — orquestra Lighthouse + fetch do HTML + verificação de links em paralelo, monta o relatório, carrega preços, gera HTML e PDF; `analisarLote` — roda vários sites em sequência, nunca em paralelo, com limite de requisições reduzido por padrão; `lerListaDeSites` — parser do arquivo de lista). `src/cli.ts` (comandos `analisar` e `lote`). `README.md` reescrito com pré-requisito (Chrome instalado), os 3 passos, modo lote e limitações.
+- Verificação rodada: `vitest run` → 4 testes novos em `analisar.test.ts`, incluindo dois testes de ponta a ponta de verdade (1 site, depois 2 em lote) que rodam Lighthouse + links + HTML real — nada mockado. `pnpm --filter raio-x-sites verificar` (tsc + vitest) → 26 testes, exit 0. **Além disso, rodei o CLI manualmente** (critério C5 pede isso explicitamente): compilei com `tsc`, subi um servidor de fixture em segundo plano, rodei `node dist/cli.js analisar <url> --negocio "Padaria Manual"` de verdade, conferi que gerou `raio-x-padaria-manual.html` (16KB, com screenshot embutido) e `.pdf` (57KB, assinatura `%PDF-` válida), e li o HTML gerado linha por linha — a nota (8.1/10), o único problema real do ambiente de teste ("Site sem conexão segura", porque o servidor de fixture é HTTP puro) e a proposta (R$150, "Configurar certificado HTTPS") bateram exatamente com o esperado.
+- Problemas: um erro real de tipos em `analisar.ts` — passar `{ limiteRequisicoes: undefined }` para `verificarLinks` não é permitido com `exactOptionalPropertyTypes: true` (é diferente de simplesmente omitir a propriedade) — corrigido só passando a chave quando o valor realmente existe.
+- Arquivos de teste manual (`raio-x-padaria-manual.html/pdf`, pasta `dist/`, servidor em segundo plano) foram todos apagados/parados depois — não fazem parte do repositório.
