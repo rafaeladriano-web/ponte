@@ -37,6 +37,7 @@ mkdirSync(join(destino, "src"), { recursive: true });
 const pacoteRaiz = JSON.parse(readFileSync(join(root, "package.json"), "utf8"));
 const versaoTypescript = pacoteRaiz.devDependencies.typescript;
 const versaoVitest = pacoteRaiz.devDependencies.vitest;
+const versaoTiposNode = pacoteRaiz.devDependencies["@types/node"];
 
 const packageJson = {
   name: nome,
@@ -47,6 +48,7 @@ const packageJson = {
     verificar: "tsc --noEmit -p tsconfig.json && vitest run",
   },
   devDependencies: {
+    "@types/node": versaoTiposNode,
     typescript: versaoTypescript,
     vitest: versaoVitest,
   },

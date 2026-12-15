@@ -1,0 +1,46 @@
+# 20 pedidos de exemplo, cada um com a faixa de nota esperada (não um valor exato —
+# é uma faixa, porque a nota exata depende de detalhes de texto). "baixa" = 0-30,
+# "media" = 31-65, "alta" = 66-100. A intenção de cada pedido (quantos dos 5
+# elementos — objetivo/contexto/público/formato/restrições — ele inclui de propósito)
+# está no comentário ao lado.
+
+- texto: "oi"
+  faixa: baixa # 0 elementos
+- texto: "me ajuda com uma coisa"
+  faixa: baixa # 0 elementos
+- texto: "preciso de um texto"
+  faixa: baixa # 0 elementos (sem verbo de ação específico)
+- texto: "você pode fazer um favor pra mim"
+  faixa: baixa # 0 elementos
+- texto: "escreva algo"
+  faixa: baixa # 1 elemento (só objetivo)
+- texto: "crie uma lista"
+  faixa: media # 2 elementos (objetivo + formato)
+- texto: "explique machine learning para iniciantes"
+  faixa: media # 2 elementos (objetivo + público)
+- texto: "resuma este artigo em um parágrafo"
+  faixa: media # 2 elementos (objetivo + formato)
+- texto: "compare dois planos de internet numa tabela"
+  faixa: media # 2 elementos (objetivo + formato)
+- texto: "liste 5 ideias para o meu projeto de horta comunitária"
+  faixa: media # objetivo + formato + contexto (projeto)
+- texto: "escreva um e-mail para um cliente sobre o atraso na entrega, até 100 palavras"
+  faixa: alta # objetivo + formato(e-mail) + contexto(cliente) + restrições(até 100 palavras)
+- texto: "explique o que é Pix para minha avó, em um parágrafo simples, sem jargão técnico"
+  faixa: alta # objetivo + público(avó) + formato(parágrafo) + restrições(sem jargão)
+- texto: "crie um roteiro de vídeo de 3 minutos para iniciantes em programação, em tópicos, sem usar termos em inglês"
+  faixa: alta # objetivo + público + formato(tópicos) + restrições
+- texto: "resuma esta reunião do projeto em uma lista de até 10 tópicos para o cliente, porque ele não pôde participar"
+  faixa: alta # objetivo + contexto(projeto/cliente/porque) + formato(lista) + restrições(até 10)
+- texto: "traduza este parágrafo para inglês, mantendo o tom formal, para um investidor, no máximo 200 palavras"
+  faixa: alta # objetivo + formato + público + restrições
+- texto: "corrija este texto para um público não técnico, em markdown, sem mudar o significado"
+  faixa: alta # objetivo + público + formato + restrições
+- texto: "me dá uma ideia"
+  faixa: baixa # 0 elementos
+- texto: "preciso de ajuda com meu projeto, mas não sei nem por onde começar"
+  faixa: baixa # só contexto (projeto) = 20 pontos = ainda "baixa"; minha expectativa original (media) estava matematicamente errada, corrigida depois de rodar o teste de verdade
+- texto: "gere um resumo de até 5 linhas sobre a minha empresa para um investidor"
+  faixa: alta # objetivo + formato(linhas) + contexto(minha empresa) + público(investidor) + restrições(até)
+- texto: "organize essas informações"
+  faixa: baixa # 1 elemento (só objetivo, "organize")

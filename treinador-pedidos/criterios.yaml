@@ -1,0 +1,122 @@
+# Critérios de avaliação do modo offline (heurísticas, sem IA).
+# Cada critério vale no máximo "peso" pontos; a soma dos 5 pesos dá a nota máxima (100).
+# Edite as listas de marcadores para ajustar a sensibilidade do avaliador.
+
+objetivo:
+  peso: 20
+  verbos_acao:
+    - crie
+    - criar
+    - escreva
+    - escrever
+    - gere
+    - gerar
+    - resuma
+    - resumir
+    - compare
+    - comparar
+    - explique
+    - explicar
+    - liste
+    - listar
+    - traduza
+    - traduzir
+    - corrija
+    - corrigir
+    - revise
+    - revisar
+    - analise
+    - analisar
+    - desenhe
+    - construa
+    - construir
+    - implemente
+    - implementar
+    - ajude a
+    - sugira
+    - sugerir
+    - recomende
+    - recomendar
+    - calcule
+    - calcular
+    - organize
+    - organizar
+  lacuna: 'Diga o que você quer que eu faça — um verbo de ação como "escreva", "resuma", "compare", "liste".'
+
+contexto:
+  peso: 20
+  marcadores:
+    - porque
+    - "para que"
+    - contexto
+    - sobre o
+    - sobre a
+    - projeto
+    - empresa
+    - cliente
+    - situação
+    - histórico
+    - atualmente
+    - meu negócio
+    - minha empresa
+  tamanho_minimo_caracteres: 60
+  lacuna: "Conte um pouco do contexto: por que precisa disso, para qual projeto ou situação."
+
+publico:
+  peso: 20
+  marcadores:
+    - "para iniciante"
+    - "para especialista"
+    - "para criança"
+    - "para cliente"
+    - "para desenvolvedor"
+    - "para aluno"
+    - "para leigo"
+    - "para técnico"
+    - "não técnico"
+    - "para adulto"
+    - "para minha avó"
+    - "para investidor"
+    - "para gerente"
+    - público
+    - audiência
+  lacuna: "Diga para quem é isso — iniciante, especialista, cliente, criança, investidor?"
+
+formato:
+  peso: 20
+  marcadores:
+    - lista
+    - tabela
+    - parágrafo
+    - markdown
+    - código
+    - e-mail
+    - email
+    - resumo
+    - tópicos
+    - palavras
+    - linhas
+    - bullet
+    - passo a passo
+    - slide
+    - planilha
+  lacuna: "Diga o formato que você quer: lista, tabela, parágrafo curto, código, e-mail?"
+
+restricoes:
+  peso: 20
+  marcadores:
+    - "não pode"
+    - "não use"
+    - "não inclua"
+    - sem jargão
+    - "até "
+    - "no máximo"
+    - orçamento
+    - prazo
+    - evite
+    - nunca
+    - apenas
+    - somente
+    - "no mínimo"
+    - deadline
+  lacuna: "Tem alguma restrição? (tamanho máximo, o que evitar, prazo, orçamento)"
