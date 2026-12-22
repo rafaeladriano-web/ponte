@@ -248,6 +248,18 @@ importers:
         specifier: 5.1.2
         version: 5.1.2(@types/node@24.19.5)(vite@8.4.1(@types/node@24.19.5))
 
+  recibos:
+    devDependencies:
+      '@types/node':
+        specifier: 24.19.5
+        version: 24.19.5
+      typescript:
+        specifier: 7.0.2
+        version: 7.0.2
+      vitest:
+        specifier: 5.1.2
+        version: 5.1.2(@types/node@24.19.5)(vite@8.4.1(@types/node@24.19.5))
+
   skills-brasil:
     dependencies:
       fast-xml-parser:

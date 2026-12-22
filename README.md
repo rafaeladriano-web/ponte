@@ -29,7 +29,7 @@ Se `pnpm verificar` passar, o repositório está pronto. Para criar um projeto n
 | 00 | [Fundação](prompts/00-fundacao.md) | Base do repositório | ✅ |
 | 01 | [Treinador de Pedidos](prompts/01-treinador-pedidos.md) | Aprender | ✅ |
 | 02 | [Contrato de Tarefa](prompts/02-contrato-tarefa.md) | Confiar | ✅ |
-| 03 | [Recibos](prompts/03-recibos.md) | Confiar | ⬜ |
+| 03 | [Recibos](prompts/03-recibos.md) | Confiar | 🔄 |
 | 04 | [Roteador de Risco](prompts/04-roteador-risco.md) | Confiar | ⬜ |
 | 05 | [Livro Executável](prompts/05-livro-executavel.md) | Aprender | ⬜ |
 | 06 | [MCP Doutor](prompts/06-mcp-doutor.md) | Entrar | ⬜ |
