@@ -31,7 +31,7 @@ Se `pnpm verificar` passar, o repositório está pronto. Para criar um projeto n
 | 02 | [Contrato de Tarefa](prompts/02-contrato-tarefa.md) | Confiar | ✅ |
 | 03 | [Recibos](prompts/03-recibos.md) | Confiar | 🔄 |
 | 04 | [Roteador de Risco](prompts/04-roteador-risco.md) | Confiar | ✅ |
-| 05 | [Livro Executável](prompts/05-livro-executavel.md) | Aprender | ⬜ |
+| 05 | [Livro Executável](prompts/05-livro-executavel.md) | Aprender | 🔄 |
 | 06 | [MCP Doutor](prompts/06-mcp-doutor.md) | Entrar | ⬜ |
 | 07 | [Mochila de Contexto](prompts/07-mochila-contexto.md) | Entrar | ⬜ |
 | 08 | [Skills Brasil](prompts/08-skills-brasil.md) | Construir | ✅ |

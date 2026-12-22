@@ -1,0 +1,47 @@
+objetivo: >
+  Aplicar a regra "confiança não é prova" numa conversa real que você já teve
+  (ou vai ter agora) com uma IA, identificando o que ela acertou e o que
+  merece conferência antes de usar.
+
+instrucoes: >
+  Escreva, em até 10 linhas, sobre uma conversa real com uma IA relacionada
+  ao seu trabalho, negócio ou estudo. Conte: (1) o que você pediu, (2) o que
+  a IA respondeu que você considera um acerto de verdade, e (3) pelo menos
+  um ponto da resposta que você conferiria antes de usar, explicando por quê
+  você desconfiaria justamente dele.
+
+rubrica:
+  - criterio: Conversa real e específica
+    descricao: >
+      A resposta descreve uma situação concreta (o que foi pedido, sobre o
+      quê), não um exemplo genérico ou inventado.
+    peso: 25
+  - criterio: Acerto identificado com clareza
+    descricao: >
+      Aponta pelo menos uma coisa específica que a IA fez bem — não só "ela
+      ajudou bastante", mas o quê exatamente.
+    peso: 25
+  - criterio: Ponto de conferência justificado
+    descricao: >
+      Identifica pelo menos uma parte da resposta que merece checagem, e
+      explica o motivo (ela trata de fato recente, número que muda, dado
+      específico da pessoa, etc.) — não só "pode estar errado".
+    peso: 25
+  - criterio: Linguagem clara
+    descricao: >
+      Texto direto, frases curtas, sem jargão técnico desnecessário.
+    peso: 25
+
+exemplo_resposta_fraca: >
+  Usei a IA pra me ajudar com um texto do meu trabalho. Ela ajudou bastante
+  e ficou bom. Só tem que ter cuidado porque às vezes a IA erra em algumas
+  coisas, então sempre bom conferir antes de usar.
+
+exemplo_resposta_forte: >
+  Pedi pra IA escrever a descrição de um produto novo da minha loja (um kit
+  de skincare). Ela acertou em montar uma descrição organizada, com os
+  benefícios em tópicos e um tom vendedor que eu não teria pensado sozinha.
+  O ponto que eu conferiria antes de publicar: ela escreveu "hidrata a pele
+  em até 24 horas" como se fosse um dado testado do produto — isso ela
+  inventou, porque eu não mandei nenhum laudo ou teste pra ela, só o nome do
+  produto. Vou tirar esse número ou confirmar com o fabricante antes de usar.
