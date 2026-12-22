@@ -90,5 +90,10 @@ describe("servidor MCP (treinador-pedidos)", () => {
       .prepare("SELECT ficou_bom FROM resultados WHERE avaliacao_id = ?")
       .get(avaliacao.id) as { ficou_bom: number } | undefined;
     expect(linha?.ficou_bom).toBe(1);
-  });
+    // Timeout maior que o padrão (5s): este teste faz 5 chamadas MCP
+    // seguidas, cada uma lendo/escrevendo no SQLite via node:sqlite — em
+    // runner de CI Windows compartilhado e sob carga (rodando junto com as
+    // suítes dos outros 6 projetos no `pnpm verificar` da raiz), isso já
+    // estourou o padrão uma vez de verdade (CI #13, windows-latest).
+  }, 15_000);
 });
