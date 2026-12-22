@@ -1,0 +1,25 @@
+titulo: Contrato de Tarefa — dogfooding
+criterios:
+  - id: C1
+    descricao: CONTRATO.md existe
+    verificador:
+      tipo: arquivo_existe
+      caminho: CONTRATO.md
+  - id: C2
+    descricao: README.md existe
+    verificador:
+      tipo: arquivo_existe
+      caminho: README.md
+  - id: C3
+    descricao: package.json declara o nome certo do projeto
+    verificador:
+      tipo: json_campo
+      caminho: package.json
+      campo: name
+      valor_esperado: contrato-tarefa
+  - id: C4
+    descricao: TypeScript compila sem erros
+    verificador:
+      tipo: comando
+      comando: pnpm exec tsc --noEmit -p tsconfig.json
+      codigo_saida_esperado: 0

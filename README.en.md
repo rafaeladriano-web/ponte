@@ -30,7 +30,7 @@ If `pnpm verify` passes, the repo is ready. To scaffold a new project: `pnpm new
 |---|---|---|---|
 | 00 | [Foundation](prompts/00-fundacao.md) | Repository base | ✅ |
 | 01 | [Order Coach](prompts/01-treinador-pedidos.md) | Learn | ✅ |
-| 02 | [Task Contract](prompts/02-contrato-tarefa.md) | Trust | ⬜ |
+| 02 | [Task Contract](prompts/02-contrato-tarefa.md) | Trust | ✅ |
 | 03 | [Receipts](prompts/03-recibos.md) | Trust | ⬜ |
 | 04 | [Risk Router](prompts/04-roteador-risco.md) | Trust | ⬜ |
 | 05 | [Executable Book](prompts/05-livro-executavel.md) | Learn | ⬜ |
