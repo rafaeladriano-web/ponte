@@ -32,7 +32,7 @@ If `pnpm verify` passes, the repo is ready. To scaffold a new project: `pnpm new
 | 01 | [Order Coach](prompts/01-treinador-pedidos.md) | Learn | ✅ |
 | 02 | [Task Contract](prompts/02-contrato-tarefa.md) | Trust | ✅ |
 | 03 | [Receipts](prompts/03-recibos.md) | Trust | 🔄 |
-| 04 | [Risk Router](prompts/04-roteador-risco.md) | Trust | ⬜ |
+| 04 | [Risk Router](prompts/04-roteador-risco.md) | Trust | ✅ |
 | 05 | [Executable Book](prompts/05-livro-executavel.md) | Learn | ⬜ |
 | 06 | [MCP Doctor](prompts/06-mcp-doutor.md) | Get in | ⬜ |
 | 07 | [Context Backpack](prompts/07-mochila-contexto.md) | Get in | ⬜ |

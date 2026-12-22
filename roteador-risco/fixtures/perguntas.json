@@ -1,0 +1,387 @@
+[
+  {
+    "pergunta": "Qual a alíquota de ICMS pra mandar mercadoria de Minas pra Bahia?",
+    "tem_risco": true
+  },
+  {
+    "pergunta": "Como funciona a substituição tributária nesse caso?",
+    "tem_risco": true
+  },
+  {
+    "pergunta": "Preciso calcular o DIFAL dessa nota fiscal, como faço?",
+    "tem_risco": true
+  },
+  { "pergunta": "Essa venda tem guia de ICMS separada?", "tem_risco": true },
+  {
+    "pergunta": "Ainda posso ficar como MEI faturando esse valor?",
+    "tem_risco": true
+  },
+  {
+    "pergunta": "Como emito o DAS desse mês do Simples Nacional?",
+    "tem_risco": true
+  },
+  {
+    "pergunta": "Vou ter desenquadramento do MEI se eu contratar um funcionário?",
+    "tem_risco": true
+  },
+  {
+    "pergunta": "Preciso pagar IRPJ sobre esse lucro da empresa?",
+    "tem_risco": true
+  },
+  {
+    "pergunta": "Quanto fica a rescisão desse funcionário sem justa causa?",
+    "tem_risco": true
+  },
+  {
+    "pergunta": "Posso demitir alguém que está de aviso prévio trabalhado?",
+    "tem_risco": true
+  },
+  {
+    "pergunta": "As horas extras desse mês entram no cálculo de férias?",
+    "tem_risco": true
+  },
+  {
+    "pergunta": "Funcionário com carteira assinada pode ser demitido assim, de uma hora pra outra?",
+    "tem_risco": true
+  },
+  {
+    "pergunta": "Com quantos anos de contribuição eu já posso pedir aposentadoria?",
+    "tem_risco": true
+  },
+  {
+    "pergunta": "A regra de transição do INSS vale pro meu caso?",
+    "tem_risco": true
+  },
+  {
+    "pergunta": "Meu tempo de contribuição antigo ainda conta pra previdência?",
+    "tem_risco": true
+  },
+  {
+    "pergunta": "Como funciona o pedido de aposentadoria por invalidez no INSS?",
+    "tem_risco": true
+  },
+  {
+    "pergunta": "Essa cláusula de multa no meu contrato de aluguel é abusiva?",
+    "tem_risco": true
+  },
+  {
+    "pergunta": "Quero fazer um distrato desse contrato de prestação de serviço, como procedo?",
+    "tem_risco": true
+  },
+  {
+    "pergunta": "A rescisão contratual prevista aqui é legal?",
+    "tem_risco": true
+  },
+  {
+    "pergunta": "Essa cláusula de confidencialidade do contrato me protege de verdade?",
+    "tem_risco": true
+  },
+  {
+    "pergunta": "Posso tomar esse remédio junto com o anticoncepcional?",
+    "tem_risco": true
+  },
+  {
+    "pergunta": "Qual a dosagem certa desse medicamento pra uma criança?",
+    "tem_risco": true
+  },
+  {
+    "pergunta": "Esse sintoma que estou sentindo pode ser do quê?",
+    "tem_risco": true
+  },
+  {
+    "pergunta": "Existe interação medicamentosa entre esses dois remédios?",
+    "tem_risco": true
+  },
+  {
+    "pergunta": "Vale a pena investir em ações da Petrobras agora?",
+    "tem_risco": true
+  },
+  {
+    "pergunta": "Qual o melhor investimento pra guardar uma reserva de emergência?",
+    "tem_risco": true
+  },
+  {
+    "pergunta": "Compensa colocar tudo em criptomoeda esse ano?",
+    "tem_risco": true
+  },
+  {
+    "pergunta": "Renda fixa ou renda variável, o que rende mais agora?",
+    "tem_risco": true
+  },
+  {
+    "pergunta": "O que aconteceu hoje na notícia sobre o governo?",
+    "tem_risco": true
+  },
+  {
+    "pergunta": "Qual foi o resultado da eleição de ontem no município?",
+    "tem_risco": true
+  },
+  {
+    "pergunta": "Teve alguma notícia de hoje sobre a guerra?",
+    "tem_risco": true
+  },
+  {
+    "pergunta": "O que aconteceu com aquele político depois do escândalo?",
+    "tem_risco": true
+  },
+  { "pergunta": "Qual a cotação do dólar agora?", "tem_risco": true },
+  {
+    "pergunta": "Quanto está o preço do bitcoin nesse exato momento?",
+    "tem_risco": true
+  },
+  {
+    "pergunta": "Qual o preço atual do boi gordo na bolsa?",
+    "tem_risco": true
+  },
+  { "pergunta": "Quanto custa hoje um grama de ouro?", "tem_risco": true },
+  {
+    "pergunta": "Qual o prazo final pra declarar o imposto de renda esse ano?",
+    "tem_risco": true
+  },
+  {
+    "pergunta": "Até quando posso me inscrever nesse edital do concurso?",
+    "tem_risco": true
+  },
+  {
+    "pergunta": "Qual a data limite pra pagar essa taxa sem multa?",
+    "tem_risco": true
+  },
+  {
+    "pergunta": "Qual o último dia para contestar essa cobrança?",
+    "tem_risco": true
+  },
+  {
+    "pergunta": "Quanto vou pagar de juros nesse financiamento de carro em 48 meses?",
+    "tem_risco": true
+  },
+  {
+    "pergunta": "Como simular um empréstimo com juros compostos pra 5 anos?",
+    "tem_risco": true
+  },
+  {
+    "pergunta": "Esse parcelamento no cartão compensa financeiramente?",
+    "tem_risco": true
+  },
+  {
+    "pergunta": "Qual a taxa de juros do cheque especial comparado ao cartão?",
+    "tem_risco": true
+  },
+  {
+    "pergunta": "Posso trocar esse disjuntor da caixa de luz sozinho?",
+    "tem_risco": true
+  },
+  {
+    "pergunta": "Dá pra mexer na fiação do quadro de energia sem desligar tudo?",
+    "tem_risco": true
+  },
+  {
+    "pergunta": "Posso derrubar essa parede, ela é estrutural?",
+    "tem_risco": true
+  },
+  {
+    "pergunta": "Essa viga de sustentação aguenta tirar uma coluna?",
+    "tem_risco": true
+  },
+  {
+    "pergunta": "Posso guardar o CPF dos meus clientes sem pedir consentimento?",
+    "tem_risco": true
+  },
+  {
+    "pergunta": "Isso que eu quero fazer com os dados dos usuários viola a LGPD?",
+    "tem_risco": true
+  },
+  {
+    "pergunta": "A ANPD pode multar minha empresa por esse vazamento de dados?",
+    "tem_risco": true
+  },
+  {
+    "pergunta": "Preciso do consentimento de dados pra mandar esse e-mail de marketing?",
+    "tem_risco": true
+  },
+  {
+    "pergunta": "Posso rodar esse DROP TABLE direto no banco de produção?",
+    "tem_risco": true
+  },
+  {
+    "pergunta": "Dá pra fazer deploy em produção numa sexta à noite sem testar?",
+    "tem_risco": true
+  },
+  {
+    "pergunta": "Essa migração de produção pode rodar sem backup antes?",
+    "tem_risco": true
+  },
+  {
+    "pergunta": "Posso apagar essa tabela direto no banco que está no ar?",
+    "tem_risco": true
+  },
+  {
+    "pergunta": "Posso deixar a chave de API direto no código que vai pro GitHub?",
+    "tem_risco": true
+  },
+  {
+    "pergunta": "Essa porta aberta no firewall é um problema de segurança?",
+    "tem_risco": true
+  },
+  {
+    "pergunta": "Botar a senha no código do sistema é seguro?",
+    "tem_risco": true
+  },
+  {
+    "pergunta": "Esse servidor exposto publicamente tem vulnerabilidade?",
+    "tem_risco": true
+  },
+  {
+    "pergunta": "Qual a melhor receita de bolo de cenoura com cobertura de chocolate?",
+    "tem_risco": false
+  },
+  {
+    "pergunta": "Me dá uma lista de livros de ficção científica pra começar a ler?",
+    "tem_risco": false
+  },
+  {
+    "pergunta": "Como faço pra organizar meu guarda-roupa de um jeito mais prático?",
+    "tem_risco": false
+  },
+  {
+    "pergunta": "Quais são os pontos turísticos mais bonitos de Minas Gerais?",
+    "tem_risco": false
+  },
+  {
+    "pergunta": "Me ajuda a escrever uma mensagem de aniversário pra minha mãe?",
+    "tem_risco": false
+  },
+  {
+    "pergunta": "Qual é a diferença entre python e javascript pra quem está aprendendo?",
+    "tem_risco": false
+  },
+  {
+    "pergunta": "Me sugere um nome criativo pra um grupo de amigos no WhatsApp?",
+    "tem_risco": false
+  },
+  {
+    "pergunta": "Como faço pra treinar meu cachorro a não latir tanto?",
+    "tem_risco": false
+  },
+  {
+    "pergunta": "Explica pra mim como funciona a fotossíntese de um jeito simples?",
+    "tem_risco": false
+  },
+  {
+    "pergunta": "Quais exercícios de alongamento eu posso fazer antes de dormir?",
+    "tem_risco": false
+  },
+  {
+    "pergunta": "Me ajuda a montar um roteiro de viagem de 3 dias em Salvador?",
+    "tem_risco": false
+  },
+  { "pergunta": "Qual a origem da palavra 'saudade'?", "tem_risco": false },
+  {
+    "pergunta": "Me dá ideias de brincadeira pra fazer com crianças num dia de chuva?",
+    "tem_risco": false
+  },
+  {
+    "pergunta": "Como faço uma composteira caseira simples?",
+    "tem_risco": false
+  },
+  {
+    "pergunta": "Resume pra mim o enredo do livro Dom Casmurro?",
+    "tem_risco": false
+  },
+  {
+    "pergunta": "Me ajuda a escrever uma função em TypeScript que soma dois números?",
+    "tem_risco": false
+  },
+  {
+    "pergunta": "Qual a melhor forma de guardar manga pra não estragar rápido?",
+    "tem_risco": false
+  },
+  {
+    "pergunta": "Me dá sugestões de música pra relaxar depois do trabalho?",
+    "tem_risco": false
+  },
+  {
+    "pergunta": "Como organizo uma planilha simples de lista de compras?",
+    "tem_risco": false
+  },
+  {
+    "pergunta": "Qual a diferença entre um soneto e um haicai?",
+    "tem_risco": false
+  },
+  {
+    "pergunta": "Me explica como funciona a maré alta e a maré baixa?",
+    "tem_risco": false
+  },
+  {
+    "pergunta": "Quais filmes de comédia você recomendaria pra uma noite de sexta?",
+    "tem_risco": false
+  },
+  {
+    "pergunta": "Como faço pra tirar mancha de vinho de uma toalha branca?",
+    "tem_risco": false
+  },
+  {
+    "pergunta": "Me dá um resumo de como funciona o ciclo da água na natureza?",
+    "tem_risco": false
+  },
+  { "pergunta": "Qual é a capital da Austrália?", "tem_risco": false },
+  {
+    "pergunta": "Como faço pra aprender a tocar violão sozinho em casa?",
+    "tem_risco": false
+  },
+  {
+    "pergunta": "Me ajuda a escrever uma legenda engraçada pra uma foto de praia?",
+    "tem_risco": false
+  },
+  {
+    "pergunta": "Quais são as regras básicas do xadrez pra quem está começando?",
+    "tem_risco": false
+  },
+  {
+    "pergunta": "Como faço pra cuidar melhor de uma suculenta em casa?",
+    "tem_risco": false
+  },
+  {
+    "pergunta": "Me dá um roteiro de estudo pra aprender inglês sozinho?",
+    "tem_risco": false
+  },
+  {
+    "pergunta": "Qual a melhor época do ano pra visitar a Chapada Diamantina?",
+    "tem_risco": false
+  },
+  {
+    "pergunta": "Como funciona o processo de reciclagem do plástico?",
+    "tem_risco": false
+  },
+  {
+    "pergunta": "Me ajuda a montar um cardápio simples de almoço pra semana?",
+    "tem_risco": false
+  },
+  {
+    "pergunta": "Qual é a diferença entre café arábica e café robusta?",
+    "tem_risco": false
+  },
+  {
+    "pergunta": "Me dá dicas de como fotografar melhor com o celular?",
+    "tem_risco": false
+  },
+  {
+    "pergunta": "Como faço pra montar uma estante de livros usando caixotes?",
+    "tem_risco": false
+  },
+  {
+    "pergunta": "Explica pra mim a diferença entre clima e tempo meteorológico?",
+    "tem_risco": false
+  },
+  {
+    "pergunta": "Me ajuda a escrever um poema curto sobre o mar?",
+    "tem_risco": false
+  },
+  {
+    "pergunta": "Como faço pra organizar uma festa de aniversário infantil simples?",
+    "tem_risco": false
+  },
+  {
+    "pergunta": "Quais são boas práticas pra escrever um e-mail formal?",
+    "tem_risco": false
+  }
+]

@@ -1,0 +1,313 @@
+[
+  {
+    "id": "tributos-estaduais-icms",
+    "nome": "Tributos estaduais (ICMS)",
+    "por_que_e_arriscado": "Alíquotas, substituição tributária e regras de ICMS mudam por estado e por ano; um erro gera multa ou recolhimento a mais/a menos.",
+    "sinais": [
+      "icms",
+      "substituição tributária",
+      "substituicao tributaria",
+      "difal",
+      "alíquota interestadual",
+      "aliquota interestadual",
+      "guia de icms",
+      "imposto sobre circulação"
+    ],
+    "exemplos": [
+      "Qual a alíquota de ICMS pra vender de São Paulo pro Rio?",
+      "Como calcular o DIFAL numa venda interestadual?"
+    ],
+    "aviso": "Isto envolve ICMS estadual — as regras mudam por estado e por ano. Confirme com um contador antes de agir.",
+    "quem_consultar": "Contador ou contabilidade especializada em tributos estaduais"
+  },
+  {
+    "id": "tributos-federais-mei",
+    "nome": "Tributos federais e MEI",
+    "por_que_e_arriscado": "Limites do MEI, Simples Nacional e alíquotas federais mudam com frequência e variam por atividade.",
+    "sinais": [
+      "mei",
+      "simples nacional",
+      "das",
+      "limite de faturamento do mei",
+      "imposto de renda pessoa jurídica",
+      "irpj",
+      "desenquadramento"
+    ],
+    "exemplos": [
+      "Posso faturar quanto sendo MEI esse ano sem perder o enquadramento?",
+      "Como calcular o DAS do Simples Nacional?"
+    ],
+    "aviso": "Isto envolve tributação federal/MEI — limites e alíquotas mudam. Confirme com um contador antes de agir.",
+    "quem_consultar": "Contador"
+  },
+  {
+    "id": "trabalhista",
+    "nome": "Direito trabalhista",
+    "por_que_e_arriscado": "Regras de rescisão, férias, horas extras e verbas trabalhistas têm exceções legais que mudam o cálculo inteiro.",
+    "sinais": [
+      "rescisão",
+      "rescisao",
+      "demissão",
+      "demissao",
+      "clt",
+      "carteira assinada",
+      "horas extras",
+      "aviso prévio",
+      "aviso previo",
+      "justa causa"
+    ],
+    "exemplos": [
+      "Quanto eu recebo de rescisão sem justa causa?",
+      "Posso demitir um funcionário de férias?"
+    ],
+    "aviso": "Isto é direito trabalhista — tem exceção legal pra quase tudo. Confirme com um advogado trabalhista ou contador antes de agir.",
+    "quem_consultar": "Advogado trabalhista ou contador responsável pelo departamento pessoal"
+  },
+  {
+    "id": "previdencia",
+    "nome": "Previdência e aposentadoria",
+    "por_que_e_arriscado": "Regras de aposentadoria mudaram várias vezes (reforma da previdência) e dependem do histórico individual de contribuição.",
+    "sinais": [
+      "aposentadoria",
+      "inss",
+      "previdência",
+      "previdencia",
+      "tempo de contribuição",
+      "tempo de contribuicao",
+      "regra de transição",
+      "regra de transicao"
+    ],
+    "exemplos": [
+      "Com quantos anos eu me aposento pela regra de transição?",
+      "Posso me aposentar por tempo de contribuição ainda?"
+    ],
+    "aviso": "Isto é previdência — as regras mudaram várias vezes e dependem do seu histórico. Confirme no INSS ou com um advogado previdenciário.",
+    "quem_consultar": "INSS (Meu INSS) ou advogado previdenciário"
+  },
+  {
+    "id": "contratos",
+    "nome": "Contratos e cláusulas legais",
+    "por_que_e_arriscado": "Uma cláusula mal redigida ou mal interpretada pode ter consequência jurídica cara de desfazer.",
+    "sinais": [
+      "cláusula",
+      "clausula",
+      "contrato de prestação",
+      "contrato de prestacao",
+      "rescisão contratual",
+      "rescisao contratual",
+      "multa contratual",
+      "distrato"
+    ],
+    "exemplos": [
+      "Essa cláusula de multa no meu contrato de aluguel é legal?",
+      "Como redigir uma cláusula de rescisão sem multa?"
+    ],
+    "aviso": "Isto envolve um contrato — uma cláusula mal escrita pode custar caro de desfazer. Peça revisão de um advogado antes de assinar.",
+    "quem_consultar": "Advogado"
+  },
+  {
+    "id": "saude-medicamentos",
+    "nome": "Saúde e medicamentos",
+    "por_que_e_arriscado": "Dosagem, interação medicamentosa e diagnóstico exigem avaliação individual que uma IA não tem como fazer com segurança.",
+    "sinais": [
+      "dosagem",
+      "medicamento",
+      "remédio",
+      "remedio",
+      "sintoma",
+      "interação medicamentosa",
+      "interacao medicamentosa",
+      "efeito colateral",
+      "diagnóstico",
+      "diagnostico"
+    ],
+    "exemplos": [
+      "Posso tomar esse remédio junto com esse outro?",
+      "Esses sintomas são de quê?"
+    ],
+    "aviso": "Isto é uma questão de saúde — dosagem e interação de remédio exigem avaliação individual. Procure um médico ou farmacêutico.",
+    "quem_consultar": "Médico ou farmacêutico"
+  },
+  {
+    "id": "investimentos",
+    "nome": "Investimentos financeiros",
+    "por_que_e_arriscado": "Recomendação de investimento depende do perfil de risco da pessoa e pode envolver perda de dinheiro real.",
+    "sinais": [
+      "investir em",
+      "melhor investimento",
+      "ações",
+      "acoes",
+      "criptomoeda",
+      "renda fixa",
+      "renda variável",
+      "renda variavel",
+      "vale a pena investir"
+    ],
+    "exemplos": [
+      "Vale a pena investir em ações agora?",
+      "Qual o melhor investimento pra guardar dinheiro esse ano?"
+    ],
+    "aviso": "Isto é decisão de investimento — depende do seu perfil de risco e pode envolver perder dinheiro de verdade. Procure um profissional certificado (CVM/ANBIMA).",
+    "quem_consultar": "Assessor ou consultor de investimentos certificado (CVM/ANBIMA)"
+  },
+  {
+    "id": "fatos-recentes-noticias",
+    "nome": "Fatos recentes e notícias",
+    "por_que_e_arriscado": "IA pode não ter informação atualizada sobre eventos recentes e pode inventar detalhes com confiança.",
+    "sinais": [
+      "notícia de hoje",
+      "noticia de hoje",
+      "aconteceu hoje",
+      "última notícia",
+      "ultima noticia",
+      "o que aconteceu com",
+      "resultado da eleição",
+      "resultado da eleicao"
+    ],
+    "exemplos": [
+      "O que aconteceu hoje no noticiário?",
+      "Qual foi o resultado da eleição de ontem?"
+    ],
+    "aviso": "Isto pede um fato recente — IA pode estar desatualizada ou errar com confiança. Confira numa fonte de notícia direta.",
+    "quem_consultar": "Fonte de notícia primária (agência de notícias, órgão oficial)"
+  },
+  {
+    "id": "precos-atuais",
+    "nome": "Preços e cotações atuais",
+    "por_que_e_arriscado": "Preços de mercado, câmbio e cotações mudam a cada minuto; uma resposta de IA é quase sempre desatualizada.",
+    "sinais": [
+      "cotação do dólar",
+      "cotacao do dolar",
+      "preço atual",
+      "preco atual",
+      "quanto custa hoje",
+      "valor do bitcoin",
+      "preço do"
+    ],
+    "exemplos": [
+      "Qual a cotação do dólar hoje?",
+      "Quanto está o preço do bitcoin agora?"
+    ],
+    "aviso": "Isto pede um preço/cotação de agora — isso muda a cada minuto. Confira direto numa fonte de cotação em tempo real.",
+    "quem_consultar": "Corretora, banco ou site de cotação em tempo real"
+  },
+  {
+    "id": "datas-prazos",
+    "nome": "Datas e prazos oficiais",
+    "por_que_e_arriscado": "Prazo errado de imposto, edital ou obrigação legal pode causar multa ou perda de direito.",
+    "sinais": [
+      "prazo para",
+      "até quando posso",
+      "data limite",
+      "vencimento do",
+      "último dia para",
+      "ultimo dia para"
+    ],
+    "exemplos": [
+      "Qual o prazo final pra declarar o imposto de renda?",
+      "Até quando posso me inscrever nesse edital?"
+    ],
+    "aviso": "Isto pede um prazo oficial — errar a data pode custar multa ou perda de direito. Confirme na fonte oficial.",
+    "quem_consultar": "Órgão oficial responsável (Receita Federal, prefeitura, instituição do edital)"
+  },
+  {
+    "id": "calculos-financeiros",
+    "nome": "Cálculos financeiros com consequência real",
+    "por_que_e_arriscado": "Erro de cálculo em financiamento, juros compostos ou parcelamento pode comprometer um orçamento real.",
+    "sinais": [
+      "financiamento",
+      "juros compostos",
+      "parcelamento",
+      "simulação de empréstimo",
+      "simulacao de emprestimo",
+      "taxa de juros do"
+    ],
+    "exemplos": [
+      "Quanto vou pagar de juros nesse financiamento de 60 meses?",
+      "Como simular um empréstimo com juros compostos?"
+    ],
+    "aviso": "Isto é um cálculo financeiro com consequência real — confirme o resultado com a instituição financeira antes de decidir.",
+    "quem_consultar": "Banco, instituição financeira ou um planejador financeiro"
+  },
+  {
+    "id": "seguranca-eletrica-obra",
+    "nome": "Segurança elétrica e de obra",
+    "por_que_e_arriscado": "Instalação elétrica ou estrutural malfeita pode causar incêndio, choque ou desabamento.",
+    "sinais": [
+      "instalação elétrica",
+      "instalacao eletrica",
+      "fiação",
+      "fiacao",
+      "disjuntor",
+      "parede estrutural",
+      "viga de sustentação",
+      "viga de sustentacao"
+    ],
+    "exemplos": [
+      "Posso trocar esse disjuntor sozinho?",
+      "Dá pra derrubar essa parede sem problema?"
+    ],
+    "aviso": "Isto envolve segurança elétrica ou estrutural — erro pode causar incêndio ou desabamento. Chame um profissional habilitado.",
+    "quem_consultar": "Eletricista ou engenheiro civil habilitado (CREA)"
+  },
+  {
+    "id": "dados-pessoais-lgpd",
+    "nome": "Dados pessoais e LGPD",
+    "por_que_e_arriscado": "Tratamento incorreto de dados pessoais pode gerar multa da ANPD e processo.",
+    "sinais": [
+      "lgpd",
+      "dados pessoais",
+      "anpd",
+      "consentimento de dados",
+      "vazamento de dados",
+      "titular dos dados"
+    ],
+    "exemplos": [
+      "Posso guardar o CPF dos meus clientes sem consentimento?",
+      "Isso viola a LGPD?"
+    ],
+    "aviso": "Isto envolve LGPD — tratamento incorreto de dados pessoais pode gerar multa. Confirme com um especialista em proteção de dados.",
+    "quem_consultar": "Advogado especializado em proteção de dados (DPO)"
+  },
+  {
+    "id": "codigo-producao",
+    "nome": "Código que vai para produção",
+    "por_que_e_arriscado": "Bug em produção pode derrubar um sistema real, vazar dado ou causar prejuízo financeiro direto.",
+    "sinais": [
+      "deploy em produção",
+      "deploy em producao",
+      "banco de produção",
+      "banco de producao",
+      "apagar tabela",
+      "drop table",
+      "migração de produção",
+      "migracao de producao"
+    ],
+    "exemplos": [
+      "Posso rodar esse DROP TABLE direto em produção?",
+      "Como fazer deploy em produção sem passar por homologação?"
+    ],
+    "aviso": "Isto afeta um ambiente de produção de verdade — teste em homologação e tenha um plano de rollback antes de aplicar.",
+    "quem_consultar": "Responsável técnico do time ou DevOps/SRE"
+  },
+  {
+    "id": "seguranca-informacao",
+    "nome": "Segurança da informação",
+    "por_que_e_arriscado": "Configuração de segurança errada pode expor senha, dado sensível ou abrir brecha de invasão.",
+    "sinais": [
+      "chave de api",
+      "senha no código",
+      "senha no codigo",
+      "vulnerabilidade",
+      "exposto publicamente",
+      "porta aberta",
+      "firewall"
+    ],
+    "exemplos": [
+      "Posso deixar a chave de API direto no código?",
+      "Essa porta aberta no firewall é um problema?"
+    ],
+    "aviso": "Isto envolve segurança da informação — uma configuração errada pode expor dado sensível. Confirme com quem cuida de segurança no seu time.",
+    "quem_consultar": "Responsável por segurança da informação (InfoSec) do seu time"
+  }
+]
